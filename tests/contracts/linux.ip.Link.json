@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "NS\tInterface\tMAC\tState\tMTU\tQdisc\tQlen\tFlags\n1\teth0\t00:11:22:33:44:55\tUP\t1500\tmq\t1000\tUP",
+    "expect": {
+      "iface": "eth0",
+      "namespace": "1",
+      "mtu": "1500",
+      "qdisc": "mq"
+    }
+  }
+}
