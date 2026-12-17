@@ -13,5 +13,19 @@
       "module": "kernel",
       "fields.AnalystColumn": "Review \"Symbol\", ssdt"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Index": 2,
+        "Address": "0xfffffffffffffc3a",
+        "Module": "kernel",
+        "Symbol": "ReadFile"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc3a",
+      "module": "kernel"
+    }
   }
 }
