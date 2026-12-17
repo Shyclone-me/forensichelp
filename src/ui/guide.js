@@ -19,4 +19,5 @@ const guide = {
   handles: 'Open Windows object handles.',
   check_syscall: 'System call handler mappings.',
   check_idt: 'Interrupt handler mappings.',
+  'psxview': "Each column describes a particular enumeration method. Check which checks were available and whether the process had exited. A false value alone cannot establish concealment.",
 }
