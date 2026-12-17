@@ -39,5 +39,15 @@
       "offset": "0xfffffffffffffc19",
       "offsetType": "V"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tPPID\tImageFileName\tOffset(V)\tThreads\tHandles\tSessionId\tWow64\tCreateTime\tExitTime\r\n[truncated-PID]\r\n4\t0\tSystem\t0xffff940800101000\t62\t80\t0\tFalse\t2025-06-10 09:00:00 UTC\tN/A",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 4,
+      "name": "System",
+      "offset": "0xffff940800101000",
+      "offsetType": "V"
+    }
   }
 }
