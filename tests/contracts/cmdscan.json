@@ -5,5 +5,13 @@
       "pid": 777,
       "command": "dir"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"ConsoleInfo\",\"Property\",\"Address\",\"Data\",\"AnalystColumn\"\r\n\"777\",\"cmd.exe\",\"0xf0\",\"History\",\"0xf4\",\"dir\",\"Review \"\"Data\"\", cmdscan\"\r\n",
+    "expect": {
+      "pid": 777,
+      "command": "dir",
+      "fields.AnalystColumn": "Review \"Data\", cmdscan"
+    }
   }
 }
