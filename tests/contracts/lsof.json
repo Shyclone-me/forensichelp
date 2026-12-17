@@ -13,5 +13,28 @@
       "pid": 318,
       "fields.AnalystColumn": "Review \"Size\", lsof"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8372,
+        "TID": 8372,
+        "Process": "indexer",
+        "FD": 3,
+        "Path": "/home/lab/docs.txt",
+        "Device": "8:1",
+        "Inode": 44,
+        "Type": "REG",
+        "Mode": "0644",
+        "Changed": "2023-09-12 14:01:00 UTC",
+        "Modified": "2023-09-12 14:01:00 UTC",
+        "Accessed": "2023-09-12 14:03:01 UTC",
+        "Size": 280
+      }
+    ],
+    "expect": {
+      "path": "/home/lab/docs.txt",
+      "pid": 8372
+    }
   }
 }
