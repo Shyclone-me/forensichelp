@@ -5,5 +5,13 @@
       "start": "0xffff2041",
       "module": "testmod"
     }
+  },
+  "csv": {
+    "input": "\"Module Address\",\"Core Address\",\"Init Address\",\"Module Name\",\"AnalystColumn\"\r\n\"0xffff2041\",\"0xff32\",\"0x0\",\"testmod\",\"Review \"\"Module Name\"\", check_modules\"\r\n",
+    "expect": {
+      "start": "0xffff2041",
+      "module": "testmod",
+      "fields.AnalystColumn": "Review \"Module Name\", check_modules"
+    }
   }
 }
