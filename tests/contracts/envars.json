@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tBlock\tVariable\tValue\n610\tdesktop.exe\t0x51\tTEMP\tC:\\Temp",
+    "expect": {
+      "pid": 610,
+      "command": "TEMP=C:\\Temp"
+    }
+  }
+}
