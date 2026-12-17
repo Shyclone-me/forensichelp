@@ -17,5 +17,28 @@
       "offsetType": "P",
       "fields.AnalystColumn": "Review \"ExitTime\", psxview"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset(P)": "0xfffffffffffffc1b",
+        "Name": "note",
+        "PID": 8212,
+        "pslist": "True",
+        "psscan": "True",
+        "thrdproc": "True",
+        "pspcid": "True",
+        "csrss": "True",
+        "session": "True",
+        "deskthrd": "True",
+        "ExitTime": "-"
+      }
+    ],
+    "expect": {
+      "pid": 8212,
+      "name": "note",
+      "offset": "0xfffffffffffffc1b",
+      "offsetType": "P"
+    }
   }
 }
