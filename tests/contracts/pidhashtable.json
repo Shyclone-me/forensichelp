@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "OFFSET\tPID\tTID\tPPID\tCOMM\n0xffff0192\t72\t72\t1\tlogger",
+    "expect": {
+      "pid": 72,
+      "name": "logger",
+      "tid": 72,
+      "ppid": 1
+    }
+  }
+}
