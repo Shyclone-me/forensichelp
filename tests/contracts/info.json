@@ -22,5 +22,12 @@
     "expect": {
       "fields.Value": "0xf4-alternate"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nVariable\tValue\r\n[truncated-Variable]\r\nKernel Base\t0xf4",
+    "damage": "[truncated-Variable]",
+    "expect": {
+      "fields.Value": "0xf4"
+    }
   }
 }
