@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Index\tAddress\tModule\tSymbol\n8\t0xaa\tkernel\thandler",
+    "expect": {
+      "start": "0xaa",
+      "module": "kernel"
+    }
+  }
+}
