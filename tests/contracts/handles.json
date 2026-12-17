@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tOffset\tHandleValue\tType\tGrantedAccess\tName\n992\tworker.exe\t0x3400\t0x240\tFile\t0x102\tC:\\Temp\\cache.exe",
+    "expect": {
+      "path": "C:\\Temp\\cache.exe",
+      "pid": 992
+    }
+  }
+}
