@@ -28,5 +28,13 @@
       "start": "0xfffffffffffffc3e",
       "module": "read"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nTable Address\tTable Name\tIndex\tHandler Address\tHandler Symbol\r\n[truncated-Table_Address]\r\n0x918\tsys\t7\t0x7400\tread",
+    "damage": "[truncated-Table_Address]",
+    "expect": {
+      "start": "0x7400",
+      "module": "read"
+    }
   }
 }
