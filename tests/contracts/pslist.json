@@ -17,5 +17,27 @@
       "offsetType": "V",
       "fields.AnalystColumn": "Review \"ExitTime\", pslist"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8204,
+        "PPID": "0",
+        "ImageFileName": "System",
+        "Offset(V)": "0xfffffffffffffc19",
+        "Threads": 62,
+        "Handles": 80,
+        "SessionId": "0",
+        "Wow64": "False",
+        "CreateTime": "2025-06-10 09:00:00 UTC",
+        "ExitTime": "N/A"
+      }
+    ],
+    "expect": {
+      "pid": 8204,
+      "name": "System",
+      "offset": "0xfffffffffffffc19",
+      "offsetType": "V"
+    }
   }
 }
