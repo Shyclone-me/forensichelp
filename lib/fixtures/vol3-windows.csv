@@ -1,0 +1,7 @@
+TreeDepth,PID,PPID,ImageFileName,Offset(V),Threads,Handles,SessionId,Wow64,CreateTime,ExitTime,Audit,Cmd,Path
+0,4,0,System,0xffff9d03e0230000,105,528,0,False,2024-05-02 16:31:20.000000 UTC,N/A,-,-,-
+1,288,4,smss.exe,0xffff9d03e0231200,2,54,0,False,2024-05-02 16:31:21.000000 UTC,N/A,\\Device\\HarddiskVolume3\\Windows\\System32\\smss.exe,C:\\Windows\\System32\\smss.exe,C:\\Windows\\System32\\smss.exe
+2,432,288,wininit.exe,0xffff9d03e0232400,3,75,0,False,2024-05-02 16:31:22.000000 UTC,N/A,\\Device\\HarddiskVolume3\\Windows\\System32\\wininit.exe,C:\\Windows\\System32\\wininit.exe,C:\\Windows\\System32\\wininit.exe
+3,608,432,services.exe,0xffff9d03e0233600,8,182,0,False,2024-05-02 16:31:23.000000 UTC,N/A,\\Device\\HarddiskVolume3\\Windows\\System32\\services.exe,C:\\Windows\\System32\\services.exe,C:\\Windows\\System32\\services.exe
+4,892,608,svchost.exe,0xffff9d03e0234800,46,544,0,False,2024-05-02 16:31:24.000000 UTC,N/A,\\Device\\HarddiskVolume3\\Windows\\System32\\svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalService,C:\\Windows\\System32\\svchost.exe
+3,620,432,lsass.exe,0xffff9d03e0235a00,10,612,0,False,2024-05-02 16:31:25.000000 UTC,N/A,\\Device\\HarddiskVolume3\\Windows\\System32\\lsass.exe,C:\\Windows\\System32\\lsass.exe,C:\\Windows\\System32\\lsass.exe
