@@ -1,0 +1,12 @@
+{
+  "tsv": {
+    "input": "Proto\tLocalIP\tLocalPort\tRemoteIP\tRemotePort\tState\tProcess\tPID\nTCP\t10.0.2.4\t337\t192.0.2.3\t443\tESTABLISHED\ttest\t502",
+    "expect": {
+      "local": "10.0.2.4",
+      "localPort": "337",
+      "remote": "192.0.2.3",
+      "remotePort": "443",
+      "pid": 502
+    }
+  }
+}
