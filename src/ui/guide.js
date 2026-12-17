@@ -13,7 +13,7 @@ const guide = {
   files: 'File objects or descriptors. A reference does not prove execution.',
   system: 'System metadata and clock context.',
   malfind: 'Regions selected for further investigation.',
-  envars: 'Process environment strings.',
+  'envars': "Inspect environment variables in process context. Values may be inherited, outdated or sensitive. Redact secrets before sharing a report.",
   privileges: 'Token privileges and attributes.',
   lsof: 'Open file descriptors.',
   handles: 'Open Windows object handles.',
