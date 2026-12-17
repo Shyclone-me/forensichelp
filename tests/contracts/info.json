@@ -1,0 +1,8 @@
+{
+  "tsv": {
+    "input": "Variable\tValue\nKernel Base\t0xf4",
+    "expect": {
+      "fields.Value": "0xf4"
+    }
+  }
+}
