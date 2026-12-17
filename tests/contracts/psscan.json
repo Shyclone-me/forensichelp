@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "PID\tPPID\tImageFileName\tOffset(P)\tCreateTime\tExitTime\n4\t0\tSystem\t0x80101000\t2025-06-10 09:00:00 UTC\tN/A",
+    "expect": {
+      "pid": 4,
+      "name": "System",
+      "offset": "0x80101000",
+      "offsetType": "P"
+    }
+  }
+}
