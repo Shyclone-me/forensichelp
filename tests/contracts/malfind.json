@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tStart\tEnd\tPath\tProtection\tHexdump\tDisasm\tFile output\n872\tjit\t0x4000\t0x5000\t-\trwx\t00\t-\tDisabled",
+    "expect": {
+      "start": "0x4000",
+      "end": "0x5000",
+      "perms": "rwx"
+    }
+  }
+}
