@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "Offset(P)\tPID\tPort\tProto\tProtocol\tAddress\tCreate Time\n0xff\t55\t80\t6\tTCP\t0.0.0.0\t2020-02-03 14:03:00 UTC",
+    "expect": {
+      "local": "0.0.0.0",
+      "localPort": "80",
+      "protocol": "TCP",
+      "pid": 55
+    }
+  }
+}
