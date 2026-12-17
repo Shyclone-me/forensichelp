@@ -17,5 +17,24 @@
       "pid": 55,
       "fields.AnalystColumn": "Review \"Create Time\", sockets"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset(V)": "0xfffffffffffffc21",
+        "PID": 8236,
+        "Port": 80,
+        "Proto": 6,
+        "Protocol": "TCP",
+        "Address": "0xfffffffffffffc21",
+        "Create Time": "2020-02-03 14:03:00 UTC"
+      }
+    ],
+    "expect": {
+      "local": "0xfffffffffffffc21",
+      "localPort": "80",
+      "protocol": "TCP",
+      "pid": 8236
+    }
   }
 }
