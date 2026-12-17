@@ -7,5 +7,15 @@
       "tid": 72,
       "ppid": 1
     }
+  },
+  "csv": {
+    "input": "\"OFFSET\",\"PID\",\"TID\",\"PPID\",\"COMM\",\"AnalystColumn\"\r\n\"0xffff0192\",\"72\",\"72\",\"1\",\"logger\",\"Review \"\"COMM\"\", pidhashtable\"\r\n",
+    "expect": {
+      "pid": 72,
+      "name": "logger",
+      "tid": 72,
+      "ppid": 1,
+      "fields.AnalystColumn": "Review \"COMM\", pidhashtable"
+    }
   }
 }
