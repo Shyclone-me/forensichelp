@@ -5,5 +5,13 @@
       "start": "0x7400",
       "module": "read"
     }
+  },
+  "csv": {
+    "input": "\"Table Address\",\"Table Name\",\"Index\",\"Handler Address\",\"Handler Symbol\",\"AnalystColumn\"\r\n\"0x918\",\"sys\",\"7\",\"0x7400\",\"read\",\"Review \"\"Handler Symbol\"\", check_syscall\"\r\n",
+    "expect": {
+      "start": "0x7400",
+      "module": "read",
+      "fields.AnalystColumn": "Review \"Handler Symbol\", check_syscall"
+    }
   }
 }
