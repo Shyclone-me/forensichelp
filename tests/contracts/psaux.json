@@ -30,5 +30,14 @@
       "ppid": 45,
       "command": "viewer hello"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tPPID\tCOMM\tARGS\r\n[truncated-PID]\r\n470\t45\tviewer\tviewer hello",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 470,
+      "ppid": 45,
+      "command": "viewer hello"
+    }
   }
 }
