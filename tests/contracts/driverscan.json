@@ -32,5 +32,14 @@
       "size": "64",
       "module": "sample"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset\tStart\tSize\tService Key\tDriver Name\tName\r\n[truncated-Offset]\r\n0xff\t0x40\t64\tsvc\tsample\tsample",
+    "damage": "[truncated-Offset]",
+    "expect": {
+      "start": "0x40",
+      "size": "64",
+      "module": "sample"
+    }
   }
 }
