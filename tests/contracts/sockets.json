@@ -7,5 +7,15 @@
       "protocol": "TCP",
       "pid": 55
     }
+  },
+  "csv": {
+    "input": "\"Offset(V)\",\"PID\",\"Port\",\"Proto\",\"Protocol\",\"Address\",\"Create Time\",\"AnalystColumn\"\r\n\"0xff\",\"55\",\"80\",\"6\",\"TCP\",\"0.0.0.0\",\"2020-02-03 14:03:00 UTC\",\"Review \"\"Create Time\"\", sockets\"\r\n",
+    "expect": {
+      "local": "0.0.0.0",
+      "localPort": "80",
+      "protocol": "TCP",
+      "pid": 55,
+      "fields.AnalystColumn": "Review \"Create Time\", sockets"
+    }
   }
 }
