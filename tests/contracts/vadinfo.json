@@ -6,5 +6,14 @@
       "end": "0x20fff",
       "perms": "PAGE_EXECUTE_READWRITE"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Offset\",\"Start VPN\",\"End VPN\",\"Tag\",\"Protection\",\"CommitCharge\",\"PrivateMemory\",\"Parent\",\"File\",\"File output\",\"AnalystColumn\"\r\n\"992\",\"worker.exe\",\"0x4100\",\"0x20000\",\"0x20fff\",\"VadS\",\"PAGE_EXECUTE_READWRITE\",\"1\",\"1\",\"0\",\"N/A\",\"Disabled\",\"Review \"\"File output\"\", vadinfo\"\r\n",
+    "expect": {
+      "start": "0x20000",
+      "end": "0x20fff",
+      "perms": "PAGE_EXECUTE_READWRITE",
+      "fields.AnalystColumn": "Review \"File output\", vadinfo"
+    }
   }
 }
