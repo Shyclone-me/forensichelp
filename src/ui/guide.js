@@ -14,7 +14,7 @@ const guide = {
   system: 'System metadata and clock context.',
   malfind: 'Regions selected for further investigation.',
   'envars': "Inspect environment variables in process context. Values may be inherited, outdated or sensitive. Redact secrets before sharing a report.",
-  privileges: 'Token privileges and attributes.',
+  'privileges': "Distinguish privileges present in a token from privileges enabled at capture time. An enabled privilege alone does not demonstrate use. Check the account and service role.",
   lsof: 'Open file descriptors.',
   handles: 'Open Windows object handles.',
   check_syscall: 'System call handler mappings.',
