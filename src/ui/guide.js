@@ -1,6 +1,6 @@
 'use strict'
 const guide = {
-  'linux.ip.Addr': 'Interface IPs, prefix lengths, scope and namespace.',
+  'linux.ip.Addr': "Match each address and prefix to its interface within the same network namespace. Several addresses can belong to one link. An assigned address alone shows no connection activity.",
   'linux.ip.Link': 'Link state, MAC, MTU, queue discipline and flags.',
   'pstree': "Compare the recorded PPID with indentation and the parent lifetime. A missing ancestor can reflect an exited process. Review ambiguous branches before exporting a subtree.",
   'pslist': "Use this enumeration as a baseline for the capture. Compare start times and names with scanned objects. On Linux, check PID and TID before counting leaders.",
