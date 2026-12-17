@@ -11,5 +11,16 @@
       "fields.Boot Time": "2023-09-12 13:59:58 UTC",
       "fields.AnalystColumn": "Review \"Boot Time\", boottime"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "TIME NS": "0",
+        "Boot Time": "2023-09-12 13:59:58 UTC-alternate"
+      }
+    ],
+    "expect": {
+      "fields.Boot Time": "2023-09-12 13:59:58 UTC-alternate"
+    }
   }
 }
