@@ -5,5 +5,13 @@
       "start": "0xaa",
       "module": "kernel"
     }
+  },
+  "csv": {
+    "input": "\"Index\",\"Address\",\"Module\",\"Symbol\",\"AnalystColumn\"\r\n\"8\",\"0xaa\",\"kernel\",\"handler\",\"Review \"\"Symbol\"\", check_idt\"\r\n",
+    "expect": {
+      "start": "0xaa",
+      "module": "kernel",
+      "fields.AnalystColumn": "Review \"Symbol\", check_idt"
+    }
   }
 }
