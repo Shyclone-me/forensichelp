@@ -15,5 +15,27 @@
       "path": "/bin/sys",
       "fields.AnalystColumn": "Review \"File Path\", proc_maps"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc35",
+        "Pid": 8316,
+        "Name": "sys",
+        "Start": "0x3000",
+        "End": "0x4000",
+        "Flags": "r-x",
+        "Pgoff": "0",
+        "Major": 8,
+        "Minor": 1,
+        "Inode": 46,
+        "File Path": "/bin/sys"
+      }
+    ],
+    "expect": {
+      "start": "0x3000",
+      "end": "0x4000",
+      "path": "/bin/sys"
+    }
   }
 }
