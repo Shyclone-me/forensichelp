@@ -40,5 +40,15 @@
       "offset": "0xfffffffffffffc1b",
       "offsetType": "P"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset(P)\tName\tPID\tpslist\tpsscan\tthrdproc\tpspcid\tcsrss\tsession\tdeskthrd\tExitTime\r\n[truncated-Offset(P)]\r\n0x41\tnote\t81\tTrue\tTrue\tTrue\tTrue\tTrue\tTrue\tTrue\t-",
+    "damage": "[truncated-Offset(P)]",
+    "expect": {
+      "pid": 81,
+      "name": "note",
+      "offset": "0x41",
+      "offsetType": "P"
+    }
   }
 }
