@@ -22,5 +22,12 @@
     "expect": {
       "fields.Boot Time": "2023-09-12 13:59:58 UTC-alternate"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nTIME NS\tBoot Time\r\n[truncated-TIME_NS]\r\n0\t2023-09-12 13:59:58 UTC",
+    "damage": "[truncated-TIME_NS]",
+    "expect": {
+      "fields.Boot Time": "2023-09-12 13:59:58 UTC"
+    }
   }
 }
