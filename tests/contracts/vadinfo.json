@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tOffset\tStart VPN\tEnd VPN\tTag\tProtection\tCommitCharge\tPrivateMemory\tParent\tFile\tFile output\n992\tworker.exe\t0x4100\t0x20000\t0x20fff\tVadS\tPAGE_EXECUTE_READWRITE\t1\t1\t0\tN/A\tDisabled",
+    "expect": {
+      "start": "0x20000",
+      "end": "0x20fff",
+      "perms": "PAGE_EXECUTE_READWRITE"
+    }
+  }
+}
