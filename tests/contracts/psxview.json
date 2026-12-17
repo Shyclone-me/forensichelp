@@ -7,5 +7,15 @@
       "offset": "0x41",
       "offsetType": "P"
     }
+  },
+  "csv": {
+    "input": "\"Offset(P)\",\"Name\",\"PID\",\"pslist\",\"psscan\",\"thrdproc\",\"pspcid\",\"csrss\",\"session\",\"deskthrd\",\"ExitTime\",\"AnalystColumn\"\r\n\"0x41\",\"note\",\"81\",\"True\",\"True\",\"True\",\"True\",\"True\",\"True\",\"True\",\"-\",\"Review \"\"ExitTime\"\", psxview\"\r\n",
+    "expect": {
+      "pid": 81,
+      "name": "note",
+      "offset": "0x41",
+      "offsetType": "P",
+      "fields.AnalystColumn": "Review \"ExitTime\", psxview"
+    }
   }
 }
