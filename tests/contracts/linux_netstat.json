@@ -19,5 +19,26 @@
       "pid": 502,
       "fields.AnalystColumn": "Review \"PID\", linux_netstat"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Proto": "TCP",
+        "LocalIP": "10.0.2.4",
+        "LocalPort": 337,
+        "RemoteIP": "192.0.2.3",
+        "RemotePort": 443,
+        "State": "ESTABLISHED",
+        "Process": "test",
+        "PID": 8244
+      }
+    ],
+    "expect": {
+      "local": "10.0.2.4",
+      "localPort": "337",
+      "remote": "192.0.2.3",
+      "remotePort": "443",
+      "pid": 8244
+    }
   }
 }
