@@ -40,5 +40,16 @@
       "remotePort": "443",
       "pid": 8244
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nProto\tLocalIP\tLocalPort\tRemoteIP\tRemotePort\tState\tProcess\tPID\r\n[truncated-Proto]\r\nTCP\t10.0.2.4\t337\t192.0.2.3\t443\tESTABLISHED\ttest\t502",
+    "damage": "[truncated-Proto]",
+    "expect": {
+      "local": "10.0.2.4",
+      "localPort": "337",
+      "remote": "192.0.2.3",
+      "remotePort": "443",
+      "pid": 502
+    }
   }
 }
