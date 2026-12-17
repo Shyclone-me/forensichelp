@@ -32,4 +32,5 @@ const guide = {
   'linux.sockscan': "Compare recovered endpoints with sockstat by family, protocol and addresses. Keep unknown owners unresolved. Time and collection differences can explain unmatched sockets.",
   'cmdline': "Compare recovered arguments with the process image and parent. Truncation, quoting and process changes can alter strings. Review them as text only.",
   'cmdscan': "History buffers may contain fragments from previous console sessions. Check the console reference and process metadata before attributing a command to a user.",
+  'consoles': "Separate window titles, history entries and displayed output. A displayed command can be echoed text. Compare console identifiers with cmdscan where available.",
 }
