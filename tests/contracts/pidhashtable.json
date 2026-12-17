@@ -17,5 +17,22 @@
       "ppid": 1,
       "fields.AnalystColumn": "Review \"COMM\", pidhashtable"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "OFFSET": "0xffff0192",
+        "PID": 8216,
+        "TID": 8216,
+        "PPID": 1,
+        "COMM": "logger"
+      }
+    ],
+    "expect": {
+      "pid": 8216,
+      "name": "logger",
+      "tid": 8216,
+      "ppid": 1
+    }
   }
 }
