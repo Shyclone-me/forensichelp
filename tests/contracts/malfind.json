@@ -6,5 +6,14 @@
       "end": "0x5000",
       "perms": "rwx"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Start\",\"End\",\"Path\",\"Protection\",\"Hexdump\",\"Disasm\",\"File output\",\"AnalystColumn\"\r\n\"872\",\"jit\",\"0x4000\",\"0x5000\",\"-\",\"rwx\",\"00\",\"-\",\"Disabled\",\"Review \"\"File output\"\", malfind\"\r\n",
+    "expect": {
+      "start": "0x4000",
+      "end": "0x5000",
+      "perms": "rwx",
+      "fields.AnalystColumn": "Review \"File output\", malfind"
+    }
   }
 }
