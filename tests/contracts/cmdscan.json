@@ -13,5 +13,21 @@
       "command": "dir",
       "fields.AnalystColumn": "Review \"Data\", cmdscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8268,
+        "Process": "cmd.exe",
+        "ConsoleInfo": "0xf0",
+        "Property": "History",
+        "Address": "0xfffffffffffffc29",
+        "Data": "dir"
+      }
+    ],
+    "expect": {
+      "pid": 8268,
+      "command": "dir"
+    }
   }
 }
