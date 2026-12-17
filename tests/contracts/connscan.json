@@ -19,5 +19,22 @@
       "offsetType": "P",
       "fields.AnalystColumn": "Review \"PID\", connscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset(P)": "0xfffffffffffffc20",
+        "LocalAddress": "10.0.0.2:200",
+        "RemoteAddress": "192.0.2.5:443",
+        "PID": 8232
+      }
+    ],
+    "expect": {
+      "local": "10.0.0.2",
+      "localPort": "200",
+      "remote": "192.0.2.5",
+      "remotePort": "443",
+      "offsetType": "P"
+    }
   }
 }
