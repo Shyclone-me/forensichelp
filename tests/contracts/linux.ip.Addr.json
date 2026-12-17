@@ -17,5 +17,26 @@
       "prefix": "24",
       "fields.AnalystColumn": "Review \"State\", linux.ip.Addr"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "NetNS": 1,
+        "Index": 2,
+        "Interface": "eth0",
+        "MAC": "00:11:22:33:44:55",
+        "Promiscuous": "False",
+        "IP": "192.0.2.1",
+        "Prefix": 24,
+        "Scope Type": "global",
+        "State": "UP"
+      }
+    ],
+    "expect": {
+      "iface": "eth0",
+      "namespace": "1",
+      "local": "192.0.2.1",
+      "prefix": "24"
+    }
   }
 }
