@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tValue\tPrivilege\tAttributes\tDescription\n456\tlab.exe\t5\tSeDebugPrivilege\tEnabled\tDebug",
+    "expect": {
+      "pid": 456,
+      "command": "SeDebugPrivilege"
+    }
+  }
+}
