@@ -5,5 +5,13 @@
       "pid": 781,
       "command": "Terminal"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"ConsoleInfo\",\"Property\",\"Address\",\"Data\",\"AnalystColumn\"\r\n\"781\",\"cli.exe\",\"0x40\",\"Title\",\"0xf4\",\"Terminal\",\"Review \"\"Data\"\", consoles\"\r\n",
+    "expect": {
+      "pid": 781,
+      "command": "Terminal",
+      "fields.AnalystColumn": "Review \"Data\", consoles"
+    }
   }
 }
