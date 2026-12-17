@@ -5,5 +5,13 @@
       "pid": 606,
       "command": "TEST=1"
     }
+  },
+  "csv": {
+    "input": "\"Name\",\"Pid\",\"Environment\",\"AnalystColumn\"\r\n\"lab\",\"606\",\"TEST=1\",\"Review \"\"Environment\"\", psenv\"\r\n",
+    "expect": {
+      "pid": 606,
+      "command": "TEST=1",
+      "fields.AnalystColumn": "Review \"Environment\", psenv"
+    }
   }
 }
