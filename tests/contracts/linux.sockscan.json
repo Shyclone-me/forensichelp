@@ -36,5 +36,14 @@
       "localPort": "21",
       "state": "LISTEN"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nSock Offset\tFamily\tType\tProto\tSource Addr\tSource Port\tDestination Addr\tDestination Port\tState\tFilter\r\n[truncated-Sock_Offset]\r\n0xf4\tAF_INET\tSTREAM\tTCP\t10.0.1.1\t21\t0.0.0.0\t0\tLISTEN\t-",
+    "damage": "[truncated-Sock_Offset]",
+    "expect": {
+      "local": "10.0.1.1",
+      "localPort": "21",
+      "state": "LISTEN"
+    }
   }
 }
