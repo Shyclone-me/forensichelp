@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; img-src blob: data:; base-uri 'none'; form-action 'none'; connect-src 'none'"
+    />
+    <title>SHY Memory Forensics Workbench</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body spellcheck="false">
+    <header>
+      <button id="toggle" aria-label="Toggle navigation">☰</button
+      ><strong><b>SHY</b> Memory Forensics Workbench</strong><span class="push"></span
+      ><span class="safe">● &nbsp; Offline</span
+      ><select id="cases" aria-label="Case"></select
+      ><select id="capture" aria-label="Capture"></select
+      ><button id="screen" title="Full screen">⛶</button>
+    </header>
+    <div id="shell">
+      <nav></nav>
+      <main>
+        <div class="row heading">
+          <h1></h1>
+          <span class="push"></span><button id="manage">Manage case</button
+          ><button class="primary" id="import">＋ Import evidence</button>
+        </div>
+        <section id="view"></section>
+      </main>
+    </div>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <!-- application scripts -->
+  </body>
+</html>
