@@ -25,5 +25,13 @@
       "path": "C:\\file.txt",
       "offset": "0xfffffffffffffc41"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset\tName\r\n[truncated-Offset]\r\n0xa34\tC:\\file.txt",
+    "damage": "[truncated-Offset]",
+    "expect": {
+      "path": "C:\\file.txt",
+      "offset": "0xa34"
+    }
   }
 }
