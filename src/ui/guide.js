@@ -1,0 +1,22 @@
+'use strict'
+const guide = {
+  'linux.ip.Addr': 'Interface IPs, prefix lengths, scope and namespace.',
+  'linux.ip.Link': 'Link state, MAC, MTU, queue discipline and flags.',
+  pstree: 'Parentage and task hierarchy.',
+  pslist: 'Enumerated process list.',
+  psscan: 'Scanned structures, possibly stale.',
+  process: 'Additional process enumeration evidence.',
+  network: 'Socket endpoints and ownership when present.',
+  commands: 'Recovered command or account context.',
+  memory: 'Mapped addresses, images or protection evidence.',
+  kernel: 'Module or handler inventory. Compare visibility before interpreting differences.',
+  files: 'File objects or descriptors. A reference does not prove execution.',
+  system: 'System metadata and clock context.',
+  malfind: 'Regions selected for further investigation.',
+  envars: 'Process environment strings.',
+  privileges: 'Token privileges and attributes.',
+  lsof: 'Open file descriptors.',
+  handles: 'Open Windows object handles.',
+  check_syscall: 'System call handler mappings.',
+  check_idt: 'Interrupt handler mappings.',
+}
