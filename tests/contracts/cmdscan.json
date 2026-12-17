@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tConsoleInfo\tProperty\tAddress\tData\n777\tcmd.exe\t0xf0\tHistory\t0xf4\tdir",
+    "expect": {
+      "pid": 777,
+      "command": "dir"
+    }
+  }
+}
