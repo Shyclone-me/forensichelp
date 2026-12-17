@@ -36,5 +36,13 @@
       "path": "/home/lab/docs.txt",
       "pid": 8372
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tTID\tProcess\tFD\tPath\tDevice\tInode\tType\tMode\tChanged\tModified\tAccessed\tSize\r\n[truncated-PID]\r\n318\t318\tindexer\t3\t/home/lab/docs.txt\t8:1\t44\tREG\t0644\t2023-09-12 14:01:00 UTC\t2023-09-12 14:01:00 UTC\t2023-09-12 14:03:01 UTC\t280",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "path": "/home/lab/docs.txt",
+      "pid": 318
+    }
   }
 }
