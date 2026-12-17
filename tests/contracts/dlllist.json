@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tBase\tSize\tName\tPath\tLoadCount\tLoadTime\tFile output\n756\tui.exe\t0x9000\t1024\tui.dll\tC:\\ui.dll\t1\t2021-11-02 11:00:30 UTC\tDisabled",
+    "expect": {
+      "start": "0x9000",
+      "path": "C:\\ui.dll",
+      "module": "ui.dll"
+    }
+  }
+}
