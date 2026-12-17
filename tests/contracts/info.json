@@ -11,5 +11,16 @@
       "fields.Value": "0xf4",
       "fields.AnalystColumn": "Review \"Value\", info"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Variable": "Kernel Base",
+        "Value": "0xf4-alternate"
+      }
+    ],
+    "expect": {
+      "fields.Value": "0xf4-alternate"
+    }
   }
 }
