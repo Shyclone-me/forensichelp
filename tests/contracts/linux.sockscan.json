@@ -15,5 +15,26 @@
       "state": "LISTEN",
       "fields.AnalystColumn": "Review \"Filter\", linux.sockscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Sock Offset": "0xf4",
+        "Family": "AF_INET",
+        "Type": "STREAM",
+        "Proto": "TCP",
+        "Source Addr": "10.0.1.1",
+        "Source Port": 21,
+        "Destination Addr": "0.0.0.0",
+        "Destination Port": "0",
+        "State": "LISTEN",
+        "Filter": "-"
+      }
+    ],
+    "expect": {
+      "local": "10.0.1.1",
+      "localPort": "21",
+      "state": "LISTEN"
+    }
   }
 }
