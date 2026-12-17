@@ -27,5 +27,13 @@
       "start": "0xfffffffffffffc3a",
       "module": "kernel"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nIndex\tAddress\tModule\tSymbol\r\n[truncated-Index]\r\n2\t0xff45\tkernel\tReadFile",
+    "damage": "[truncated-Index]",
+    "expect": {
+      "start": "0xff45",
+      "module": "kernel"
+    }
   }
 }
