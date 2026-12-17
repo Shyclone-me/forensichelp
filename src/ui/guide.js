@@ -1,7 +1,7 @@
 'use strict'
 const guide = {
   'linux.ip.Addr': "Match each address and prefix to its interface within the same network namespace. Several addresses can belong to one link. An assigned address alone shows no connection activity.",
-  'linux.ip.Link': 'Link state, MAC, MTU, queue discipline and flags.',
+  'linux.ip.Link': "Inspect state, MTU, flags and queue discipline. Compare namespace and interface with ip.Addr. Virtual links and bridges can account for extra interfaces.",
   'pstree': "Compare the recorded PPID with indentation and the parent lifetime. A missing ancestor can reflect an exited process. Review ambiguous branches before exporting a subtree.",
   'pslist': "Use this enumeration as a baseline for the capture. Compare start times and names with scanned objects. On Linux, check PID and TID before counting leaders.",
   'psscan': "Review scanned candidates against the list and tree. Exit fields, duplicate structures, reused PIDs and thread records can explain differences. Keep physical and virtual offsets separate.",
