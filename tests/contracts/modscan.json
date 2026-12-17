@@ -6,5 +6,14 @@
       "size": "128",
       "module": "netlab.sys"
     }
+  },
+  "csv": {
+    "input": "\"Offset\",\"Base\",\"Size\",\"Name\",\"Path\",\"File output\",\"AnalystColumn\"\r\n\"0xfa20\",\"0xf400\",\"128\",\"netlab.sys\",\"C:\\Temp\\netlab.sys\",\"Disabled\",\"Review \"\"File output\"\", modscan\"\r\n",
+    "expect": {
+      "start": "0xf400",
+      "size": "128",
+      "module": "netlab.sys",
+      "fields.AnalystColumn": "Review \"File output\", modscan"
+    }
   }
 }
