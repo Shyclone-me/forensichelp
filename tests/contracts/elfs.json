@@ -15,5 +15,22 @@
       "path": "/bin/shell",
       "fields.AnalystColumn": "Review \"File Output\", elfs"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8312,
+        "Process": "shell",
+        "Start": "0x200",
+        "End": "0x400",
+        "File Path": "/bin/shell",
+        "File Output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0x200",
+      "end": "0x400",
+      "path": "/bin/shell"
+    }
   }
 }
