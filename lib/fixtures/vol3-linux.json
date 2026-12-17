@@ -1,0 +1,71 @@
+[
+  {
+    "OFFSET (V)": 18446621409980452864,
+    "PID": 1,
+    "TID": 1,
+    "PPID": 0,
+    "COMM": "systemd",
+    "__children": [
+      {
+        "OFFSET (V)": 18446621409980469248,
+        "PID": 371,
+        "TID": 371,
+        "PPID": 1,
+        "COMM": "systemd-journal",
+        "__children": []
+      },
+      {
+        "OFFSET (V)": 18446621409980485632,
+        "PID": 495,
+        "TID": 495,
+        "PPID": 1,
+        "COMM": "sshd",
+        "__children": [
+          {
+            "OFFSET (V)": 18446621409980502016,
+            "PID": 592,
+            "TID": 592,
+            "PPID": 495,
+            "COMM": "sshd",
+            "__children": [
+              {
+                "OFFSET (V)": 18446621409980518400,
+                "PID": 618,
+                "TID": 618,
+                "PPID": 592,
+                "COMM": "bash",
+                "__children": [
+                  {
+                    "OFFSET (V)": 18446621409980534784,
+                    "PID": 656,
+                    "TID": 656,
+                    "PPID": 618,
+                    "COMM": "python3",
+                    "__children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "OFFSET (V)": 18446621409980551168,
+    "PID": 2,
+    "TID": 2,
+    "PPID": 0,
+    "COMM": "[kthreadd]",
+    "__children": [
+      {
+        "OFFSET (V)": 18446621409980567552,
+        "PID": 3,
+        "TID": 3,
+        "PPID": 2,
+        "COMM": "[kworker/0:0]",
+        "__children": []
+      }
+    ]
+  }
+]
