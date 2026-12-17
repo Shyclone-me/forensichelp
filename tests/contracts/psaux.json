@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "PID\tPPID\tCOMM\tARGS\n470\t45\tviewer\tviewer hello",
+    "expect": {
+      "pid": 470,
+      "ppid": 45,
+      "command": "viewer hello"
+    }
+  }
+}
