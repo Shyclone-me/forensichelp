@@ -29,5 +29,13 @@
       "start": "0xfffffffffffffc40",
       "module": "test"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nName\tAddress\tIn procfs\tIn sysfs\tIn scan\tTaints\r\n[truncated-Name]\r\ntest\t0x9000\tFalse\tTrue\tTrue\t-",
+    "damage": "[truncated-Name]",
+    "expect": {
+      "start": "0x9000",
+      "module": "test"
+    }
   }
 }
