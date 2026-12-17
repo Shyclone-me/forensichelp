@@ -8,5 +8,16 @@
       "remotePort": "4444",
       "pid": 992
     }
+  },
+  "csv": {
+    "input": "\"Offset\",\"Proto\",\"LocalAddr\",\"LocalPort\",\"ForeignAddr\",\"ForeignPort\",\"State\",\"PID\",\"Owner\",\"Created\",\"AnalystColumn\"\r\n\"0x1234\",\"TCPv4\",\"192.0.2.9\",\"54321\",\"198.51.100.22\",\"4444\",\"ESTABLISHED\",\"992\",\"worker.exe\",\"2025-06-10 09:01:12 UTC\",\"Review \"\"Created\"\", netscan\"\r\n",
+    "expect": {
+      "local": "192.0.2.9",
+      "localPort": "54321",
+      "remote": "198.51.100.22",
+      "remotePort": "4444",
+      "pid": 992,
+      "fields.AnalystColumn": "Review \"Created\", netscan"
+    }
   }
 }
