@@ -26,5 +26,13 @@
       "pid": 8292,
       "command": "TEST=1"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nName\tPid\tEnvironment\r\n[truncated-Name]\r\nlab\t606\tTEST=1",
+    "damage": "[truncated-Name]",
+    "expect": {
+      "pid": 606,
+      "command": "TEST=1"
+    }
   }
 }
