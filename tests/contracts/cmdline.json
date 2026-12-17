@@ -13,5 +13,18 @@
       "command": "worker.exe --job archive",
       "fields.AnalystColumn": "Review \"Args\", cmdline"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8264,
+        "Process": "worker.exe",
+        "Args": "worker.exe --job archive"
+      }
+    ],
+    "expect": {
+      "pid": 8264,
+      "command": "worker.exe --job archive"
+    }
   }
 }
