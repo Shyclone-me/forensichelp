@@ -13,5 +13,21 @@
       "module": "test",
       "fields.AnalystColumn": "Review \"Taints\", modxview"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Name": "test",
+        "Address": "0xfffffffffffffc40",
+        "In procfs": "False",
+        "In sysfs": "True",
+        "In scan": "True",
+        "Taints": "-"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc40",
+      "module": "test"
+    }
   }
 }
