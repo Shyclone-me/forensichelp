@@ -13,5 +13,19 @@
       "command": "indexer --version",
       "fields.AnalystColumn": "Review \"Command\", bash"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8288,
+        "Process": "bash",
+        "CommandTime": "2023-09-12 14:02:33 UTC",
+        "Command": "indexer --version"
+      }
+    ],
+    "expect": {
+      "pid": 8288,
+      "command": "indexer --version"
+    }
   }
 }
