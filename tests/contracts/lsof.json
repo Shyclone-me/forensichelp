@@ -5,5 +5,13 @@
       "path": "/home/lab/docs.txt",
       "pid": 318
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"TID\",\"Process\",\"FD\",\"Path\",\"Device\",\"Inode\",\"Type\",\"Mode\",\"Changed\",\"Modified\",\"Accessed\",\"Size\",\"AnalystColumn\"\r\n\"318\",\"318\",\"indexer\",\"3\",\"/home/lab/docs.txt\",\"8:1\",\"44\",\"REG\",\"0644\",\"2023-09-12 14:01:00 UTC\",\"2023-09-12 14:01:00 UTC\",\"2023-09-12 14:03:01 UTC\",\"280\",\"Review \"\"Size\"\", lsof\"\r\n",
+    "expect": {
+      "path": "/home/lab/docs.txt",
+      "pid": 318,
+      "fields.AnalystColumn": "Review \"Size\", lsof"
+    }
   }
 }
