@@ -29,5 +29,14 @@
       "size": "16384",
       "module": "testmod"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nAddress\tName\tSize\r\n[truncated-Address]\r\n0xffff880000000abc\ttestmod\t16384",
+    "damage": "[truncated-Address]",
+    "expect": {
+      "start": "0xffff880000000abc",
+      "size": "16384",
+      "module": "testmod"
+    }
   }
 }
