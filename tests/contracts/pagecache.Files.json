@@ -37,5 +37,13 @@
       "path": "/var/test",
       "fields.InodeNum": 334
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nSuperblockAddr\tMountPoint\tDevice\tInodeNum\tInodeAddr\tFileType\tInodePages\tCachedPages\tFileMode\tAccessTime\tModificationTime\tChangeTime\tFilePath\tInodeSize\r\n[truncated-SuperblockAddr]\r\n0xffff1\t/\t8:1\t334\t0x41\tREG\t1\t1\t0644\t-\t-\t-\t/var/test\t42",
+    "damage": "[truncated-SuperblockAddr]",
+    "expect": {
+      "path": "/var/test",
+      "fields.InodeNum": "334"
+    }
   }
 }
