@@ -1,0 +1,11 @@
+Volatility 3 Framework 2.26.0
+
+OFFSET (V)	PID	TID	PPID	COMM
+0xffff907020001000	1	1	0	systemd
+* 0xffff907020005000	371	371	1	systemd-journal
+* 0xffff907020009000	495	495	1	sshd
+** 0xffff90702000d000	592	592	495	sshd
+*** 0xffff907020011000	618	618	592	bash
+**** 0xffff907020015000	656	656	618	python3
+0xffff907020019000	2	2	0	[kthreadd]
+* 0xffff90702001d000	3	3	2	[kworker/0:0]
