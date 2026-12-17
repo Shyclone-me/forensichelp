@@ -8,5 +8,16 @@
       "remotePort": "443",
       "pid": 318
     }
+  },
+  "csv": {
+    "input": "\"NetNS\",\"Process Name\",\"PID\",\"TID\",\"FD\",\"Sock Offset\",\"Family\",\"Type\",\"Proto\",\"Source Addr\",\"Source Port\",\"Destination Addr\",\"Destination Port\",\"State\",\"Filter\",\"AnalystColumn\"\r\n\"11\",\"indexer\",\"318\",\"318\",\"5\",\"0x88\",\"AF_INET6\",\"STREAM\",\"TCP\",\"2001:db8::4\",\"5000\",\"2001:db8::7\",\"443\",\"ESTABLISHED\",\"-\",\"Review \"\"Filter\"\", sockstat\"\r\n",
+    "expect": {
+      "local": "2001:db8::4",
+      "remote": "2001:db8::7",
+      "localPort": "5000",
+      "remotePort": "443",
+      "pid": 318,
+      "fields.AnalystColumn": "Review \"Filter\", sockstat"
+    }
   }
 }
