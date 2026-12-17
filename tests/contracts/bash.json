@@ -27,5 +27,13 @@
       "pid": 8288,
       "command": "indexer --version"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tCommandTime\tCommand\r\n[truncated-PID]\r\n205\tbash\t2023-09-12 14:02:33 UTC\tindexer --version",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 205,
+      "command": "indexer --version"
+    }
   }
 }
