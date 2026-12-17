@@ -33,4 +33,5 @@ const guide = {
   'cmdline': "Compare recovered arguments with the process image and parent. Truncation, quoting and process changes can alter strings. Review them as text only.",
   'cmdscan': "History buffers may contain fragments from previous console sessions. Check the console reference and process metadata before attributing a command to a user.",
   'consoles': "Separate window titles, history entries and displayed output. A displayed command can be echoed text. Compare console identifiers with cmdscan where available.",
+  'psaux': "Compare the executable argument with COMM and the parent process. Scripts, wrappers and shortened task names can differ from the executable path.",
 }
