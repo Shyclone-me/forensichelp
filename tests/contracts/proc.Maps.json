@@ -37,5 +37,14 @@
       "end": "0x7f503000",
       "path": "/usr/bin/indexer"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tStart\tEnd\tFlags\tPgOff\tMajor\tMinor\tInode\tFile Path\tFile output\r\n[truncated-PID]\r\n318\tindexer\t0x7f502000\t0x7f503000\tr-x\t0\t8\t1\t15\t/usr/bin/indexer\tDisabled",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "start": "0x7f502000",
+      "end": "0x7f503000",
+      "path": "/usr/bin/indexer"
+    }
   }
 }
