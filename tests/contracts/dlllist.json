@@ -6,5 +6,14 @@
       "path": "C:\\ui.dll",
       "module": "ui.dll"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Base\",\"Size\",\"Name\",\"Path\",\"LoadCount\",\"LoadTime\",\"File output\",\"AnalystColumn\"\r\n\"756\",\"ui.exe\",\"0x9000\",\"1024\",\"ui.dll\",\"C:\\ui.dll\",\"1\",\"2021-11-02 11:00:30 UTC\",\"Disabled\",\"Review \"\"File output\"\", dlllist\"\r\n",
+    "expect": {
+      "start": "0x9000",
+      "path": "C:\\ui.dll",
+      "module": "ui.dll",
+      "fields.AnalystColumn": "Review \"File output\", dlllist"
+    }
   }
 }
