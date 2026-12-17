@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tStart\tEnd\tFile Path\tFile Output\n41\tshell\t0x200\t0x400\t/bin/shell\tDisabled",
+    "expect": {
+      "start": "0x200",
+      "end": "0x400",
+      "path": "/bin/shell"
+    }
+  }
+}
