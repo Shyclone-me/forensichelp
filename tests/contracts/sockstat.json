@@ -19,5 +19,33 @@
       "pid": 318,
       "fields.AnalystColumn": "Review \"Filter\", sockstat"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "NetNS": 11,
+        "Process Name": "indexer",
+        "PID": 8256,
+        "TID": 8256,
+        "FD": 5,
+        "Sock Offset": "0x88",
+        "Family": "AF_INET6",
+        "Type": "STREAM",
+        "Proto": "TCP",
+        "Source Addr": "2001:db8::4",
+        "Source Port": 5000,
+        "Destination Addr": "2001:db8::7",
+        "Destination Port": 443,
+        "State": "ESTABLISHED",
+        "Filter": "-"
+      }
+    ],
+    "expect": {
+      "local": "2001:db8::4",
+      "remote": "2001:db8::7",
+      "localPort": "5000",
+      "remotePort": "443",
+      "pid": 8256
+    }
   }
 }
