@@ -15,5 +15,28 @@
       "perms": "PAGE_EXECUTE_READWRITE",
       "fields.AnalystColumn": "Review \"File output\", vadinfo"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8300,
+        "Process": "worker.exe",
+        "Offset": "0xfffffffffffffc31",
+        "Start VPN": "0x20000",
+        "End VPN": "0x20fff",
+        "Tag": "VadS",
+        "Protection": "PAGE_EXECUTE_READWRITE",
+        "CommitCharge": 1,
+        "PrivateMemory": 1,
+        "Parent": "0",
+        "File": "N/A",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0x20000",
+      "end": "0x20fff",
+      "perms": "PAGE_EXECUTE_READWRITE"
+    }
   }
 }
