@@ -5,5 +5,13 @@
       "start": "0xff45",
       "module": "kernel"
     }
+  },
+  "csv": {
+    "input": "\"Index\",\"Address\",\"Module\",\"Symbol\",\"AnalystColumn\"\r\n\"2\",\"0xff45\",\"kernel\",\"ReadFile\",\"Review \"\"Symbol\"\", ssdt\"\r\n",
+    "expect": {
+      "start": "0xff45",
+      "module": "kernel",
+      "fields.AnalystColumn": "Review \"Symbol\", ssdt"
+    }
   }
 }
