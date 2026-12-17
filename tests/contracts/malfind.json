@@ -15,5 +15,25 @@
       "perms": "rwx",
       "fields.AnalystColumn": "Review \"File output\", malfind"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8308,
+        "Process": "jit",
+        "Start": "0x4000",
+        "End": "0x5000",
+        "Path": "-",
+        "Protection": "rwx",
+        "Hexdump": "00",
+        "Disasm": "-",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0x4000",
+      "end": "0x5000",
+      "perms": "rwx"
+    }
   }
 }
