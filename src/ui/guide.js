@@ -2,7 +2,7 @@
 const guide = {
   'linux.ip.Addr': 'Interface IPs, prefix lengths, scope and namespace.',
   'linux.ip.Link': 'Link state, MAC, MTU, queue discipline and flags.',
-  pstree: 'Parentage and task hierarchy.',
+  'pstree': "Compare the recorded PPID with indentation and the parent lifetime. A missing ancestor can reflect an exited process. Review ambiguous branches before exporting a subtree.",
   pslist: 'Enumerated process list.',
   psscan: 'Scanned structures, possibly stale.',
   process: 'Additional process enumeration evidence.',
