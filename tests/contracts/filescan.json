@@ -5,5 +5,13 @@
       "path": "C:\\file.txt",
       "offset": "0xa34"
     }
+  },
+  "csv": {
+    "input": "\"Offset\",\"Name\",\"AnalystColumn\"\r\n\"0xa34\",\"C:\\file.txt\",\"Review \"\"Name\"\", filescan\"\r\n",
+    "expect": {
+      "path": "C:\\file.txt",
+      "offset": "0xa34",
+      "fields.AnalystColumn": "Review \"Name\", filescan"
+    }
   }
 }
