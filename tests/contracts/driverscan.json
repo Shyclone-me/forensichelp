@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "Offset\tStart\tSize\tService Key\tDriver Name\tName\n0xff\t0x40\t64\tsvc\tsample\tsample",
+    "expect": {
+      "start": "0x40",
+      "size": "64",
+      "module": "sample"
+    }
+  }
+}
