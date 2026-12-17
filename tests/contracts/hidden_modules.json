@@ -13,5 +13,17 @@
       "module": "testmod",
       "fields.AnalystColumn": "Review \"Name\", hidden_modules"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset (V)": "0xfffffffffffffc3c",
+        "Name": "testmod"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc3c",
+      "module": "testmod"
+    }
   }
 }
