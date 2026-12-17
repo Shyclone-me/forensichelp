@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "PID\tPPID\tImageFileName\tOffset(V)\n4\t0\tSystem\t0xffff940800101000",
+    "expect": {
+      "pid": 4,
+      "name": "System",
+      "offset": "0xffff940800101000",
+      "offsetType": "V"
+    }
+  }
+}
