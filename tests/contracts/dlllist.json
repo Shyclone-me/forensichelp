@@ -15,5 +15,25 @@
       "module": "ui.dll",
       "fields.AnalystColumn": "Review \"File output\", dlllist"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8304,
+        "Process": "ui.exe",
+        "Base": "0xfffffffffffffc32",
+        "Size": 1024,
+        "Name": "ui.dll",
+        "Path": "C:\\ui.dll",
+        "LoadCount": 1,
+        "LoadTime": "2021-11-02 11:00:30 UTC",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc32",
+      "path": "C:\\ui.dll",
+      "module": "ui.dll"
+    }
   }
 }
