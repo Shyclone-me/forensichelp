@@ -13,5 +13,20 @@
       "command": "LANG=C",
       "fields.AnalystColumn": "Review \"VALUE\", linux.envars"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8296,
+        "PPID": 7,
+        "COMM": "shell",
+        "KEY": "LANG",
+        "VALUE": "C"
+      }
+    ],
+    "expect": {
+      "pid": 8296,
+      "command": "LANG=C"
+    }
   }
 }
