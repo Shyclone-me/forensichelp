@@ -1,0 +1,15 @@
+# Keep local case data, captures and reports out of the repository.
+*.mem
+*.vmem
+*.raw
+*.dmp
+*.lime
+*.shy.gz
+SHY-*
+evidence/
+cases/
+reports/
+node_modules/
+test-results/
+playwright-report/
+.env*
