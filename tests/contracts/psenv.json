@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Name\tPid\tEnvironment\nlab\t606\tTEST=1",
+    "expect": {
+      "pid": 606,
+      "command": "TEST=1"
+    }
+  }
+}
