@@ -13,5 +13,22 @@
       "pid": 992,
       "fields.AnalystColumn": "Review \"Name\", handles"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8368,
+        "Process": "worker.exe",
+        "Offset": "0xfffffffffffffc42",
+        "HandleValue": "0x240",
+        "Type": "File",
+        "GrantedAccess": "0x102",
+        "Name": "C:\\Temp\\cache.exe"
+      }
+    ],
+    "expect": {
+      "path": "C:\\Temp\\cache.exe",
+      "pid": 8368
+    }
   }
 }
