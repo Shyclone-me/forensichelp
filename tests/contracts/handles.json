@@ -30,5 +30,13 @@
       "path": "C:\\Temp\\cache.exe",
       "pid": 8368
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tOffset\tHandleValue\tType\tGrantedAccess\tName\r\n[truncated-PID]\r\n992\tworker.exe\t0x3400\t0x240\tFile\t0x102\tC:\\Temp\\cache.exe",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "path": "C:\\Temp\\cache.exe",
+      "pid": 992
+    }
   }
 }
