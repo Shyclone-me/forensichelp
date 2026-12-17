@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Table Address\tTable Name\tIndex\tHandler Address\tHandler Symbol\n0x918\tsys\t7\t0x7400\tread",
+    "expect": {
+      "start": "0x7400",
+      "module": "read"
+    }
+  }
+}
