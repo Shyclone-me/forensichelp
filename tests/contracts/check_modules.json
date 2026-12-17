@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Module Address\tCore Address\tInit Address\tModule Name\n0xffff2041\t0xff32\t0x0\ttestmod",
+    "expect": {
+      "start": "0xffff2041",
+      "module": "testmod"
+    }
+  }
+}
