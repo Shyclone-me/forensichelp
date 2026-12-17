@@ -15,5 +15,19 @@
       "module": "testmod",
       "fields.AnalystColumn": "Review \"Size\", lsmod"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Address": "0xfffffffffffffc3b",
+        "Name": "testmod",
+        "Size": 16384
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc3b",
+      "size": "16384",
+      "module": "testmod"
+    }
   }
 }
