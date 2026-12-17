@@ -47,5 +47,16 @@
       "remotePort": "443",
       "pid": 8256
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nNetNS\tProcess Name\tPID\tTID\tFD\tSock Offset\tFamily\tType\tProto\tSource Addr\tSource Port\tDestination Addr\tDestination Port\tState\tFilter\r\n[truncated-NetNS]\r\n11\tindexer\t318\t318\t5\t0x88\tAF_INET6\tSTREAM\tTCP\t2001:db8::4\t5000\t2001:db8::7\t443\tESTABLISHED\t-",
+    "damage": "[truncated-NetNS]",
+    "expect": {
+      "local": "2001:db8::4",
+      "remote": "2001:db8::7",
+      "localPort": "5000",
+      "remotePort": "443",
+      "pid": 318
+    }
   }
 }
