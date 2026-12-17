@@ -6,5 +6,14 @@
       "end": "0x4000",
       "path": "/bin/sys"
     }
+  },
+  "csv": {
+    "input": "\"Offset\",\"Pid\",\"Name\",\"Start\",\"End\",\"Flags\",\"Pgoff\",\"Major\",\"Minor\",\"Inode\",\"File Path\",\"AnalystColumn\"\r\n\"0x71\",\"46\",\"sys\",\"0x3000\",\"0x4000\",\"r-x\",\"0\",\"8\",\"1\",\"46\",\"/bin/sys\",\"Review \"\"File Path\"\", proc_maps\"\r\n",
+    "expect": {
+      "start": "0x3000",
+      "end": "0x4000",
+      "path": "/bin/sys",
+      "fields.AnalystColumn": "Review \"File Path\", proc_maps"
+    }
   }
 }
