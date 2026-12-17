@@ -1,0 +1,11 @@
+{
+  "tsv": {
+    "input": "NetNS\tIndex\tInterface\tMAC\tPromiscuous\tIP\tPrefix\tScope Type\tState\n1\t2\teth0\t00:11:22:33:44:55\tFalse\t192.0.2.1\t24\tglobal\tUP",
+    "expect": {
+      "iface": "eth0",
+      "namespace": "1",
+      "local": "192.0.2.1",
+      "prefix": "24"
+    }
+  }
+}
