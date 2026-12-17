@@ -1,0 +1,12 @@
+{
+  "tsv": {
+    "input": "Offset\tProto\tLocalAddr\tLocalPort\tForeignAddr\tForeignPort\tState\tPID\tOwner\tCreated\n0x1234\tTCPv4\t192.0.2.9\t54321\t198.51.100.22\t4444\tESTABLISHED\t992\tworker.exe\t2025-06-10 09:01:12 UTC",
+    "expect": {
+      "local": "192.0.2.9",
+      "localPort": "54321",
+      "remote": "198.51.100.22",
+      "remotePort": "4444",
+      "pid": 992
+    }
+  }
+}
