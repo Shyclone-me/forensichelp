@@ -37,5 +37,15 @@
       "mtu": "1500",
       "qdisc": "mq"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nNS\tInterface\tMAC\tState\tMTU\tQdisc\tQlen\tFlags\r\n[truncated-NS]\r\n1\teth0\t00:11:22:33:44:55\tUP\t1500\tmq\t1000\tUP",
+    "damage": "[truncated-NS]",
+    "expect": {
+      "iface": "eth0",
+      "namespace": "1",
+      "mtu": "1500",
+      "qdisc": "mq"
+    }
   }
 }
