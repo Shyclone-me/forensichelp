@@ -25,4 +25,5 @@ const guide = {
   'netstat': "Compare network state with the scanned endpoint inventory. A listener can have a wildcard peer. Check local address and state before treating the peer as an active destination.",
   'connections': "Legacy Windows connection entries associate endpoint pairs with PIDs. Record the profile and address type, then compare with connscan and process lifetimes.",
   'connscan': "Pool remnants can describe closed connections. Compare both endpoints and owner with connections. Keep the scan offset in its declared address space.",
+  'sockets': "Local bindings can describe a service without a connected peer. Check the protocol number, address and owning PID before comparing with connection records.",
 }
