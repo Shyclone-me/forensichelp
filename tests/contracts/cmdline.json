@@ -26,5 +26,13 @@
       "pid": 8264,
       "command": "worker.exe --job archive"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tArgs\r\n[truncated-PID]\r\n992\tworker.exe\tworker.exe --job archive",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 992,
+      "command": "worker.exe --job archive"
+    }
   }
 }
