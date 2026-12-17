@@ -13,5 +13,20 @@
       "command": "TEMP=C:\\Temp",
       "fields.AnalystColumn": "Review \"Value\", envars"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8276,
+        "Process": "desktop.exe",
+        "Block": "0x51",
+        "Variable": "TEMP",
+        "Value": "C:\\Temp"
+      }
+    ],
+    "expect": {
+      "pid": 8276,
+      "command": "TEMP=C:\\Temp"
+    }
   }
 }
