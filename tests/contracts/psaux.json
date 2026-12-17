@@ -15,5 +15,20 @@
       "command": "viewer hello",
       "fields.AnalystColumn": "Review \"ARGS\", psaux"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8284,
+        "PPID": 45,
+        "COMM": "viewer",
+        "ARGS": "viewer hello"
+      }
+    ],
+    "expect": {
+      "pid": 8284,
+      "ppid": 45,
+      "command": "viewer hello"
+    }
   }
 }
