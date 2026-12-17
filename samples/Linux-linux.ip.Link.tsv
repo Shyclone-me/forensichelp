@@ -1,0 +1,2 @@
+NS	Interface	MAC	State	MTU	Qdisc	Qlen	Flags
+11	lab0	02:00:00:00:00:05	UP	1500	fq	500	UP,MULTICAST

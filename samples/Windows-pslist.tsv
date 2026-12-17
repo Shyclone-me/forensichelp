@@ -1,0 +1,4 @@
+PID	PPID	ImageFileName	Offset(V)	Threads	Handles	SessionId	Wow64	CreateTime	ExitTime
+4	0	System	0xffff940800101000	62	80	0	False	2025-06-10 09:00:00 UTC	N/A
+712	4	agent.exe	0xffff940800102000	5	12	0	False	2025-06-10 09:00:05 UTC	N/A
+992	712	worker.exe	0xffff940800103000	3	30	0	False	2025-06-10 09:01:05 UTC	N/A

@@ -1,0 +1,2 @@
+PID	Process	Offset	HandleValue	Type	GrantedAccess	Name
+992	worker.exe	0x3400	0x240	File	0x102	C:\Temp\cache.exe

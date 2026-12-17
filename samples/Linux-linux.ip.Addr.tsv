@@ -1,0 +1,2 @@
+NetNS	Index	Interface	MAC	Promiscuous	IP	Prefix	Scope Type	State
+11	2	lab0	02:00:00:00:00:05	False	2001:db8::4	64	global	UP

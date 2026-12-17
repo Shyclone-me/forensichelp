@@ -1,0 +1,2 @@
+NetNS	Process Name	PID	TID	FD	Sock Offset	Family	Type	Proto	Source Addr	Source Port	Destination Addr	Destination Port	State	Filter
+11	indexer	318	318	5	0x88	AF_INET6	STREAM	TCP	2001:db8::4	5000	2001:db8::7	443	ESTABLISHED	-
