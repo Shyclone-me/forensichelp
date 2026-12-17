@@ -27,5 +27,13 @@
       "start": "0xfffffffffffffc3d",
       "module": "testmod"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nModule Address\tCore Address\tInit Address\tModule Name\r\n[truncated-Module_Address]\r\n0xffff2041\t0xff32\t0x0\ttestmod",
+    "damage": "[truncated-Module_Address]",
+    "expect": {
+      "start": "0xffff2041",
+      "module": "testmod"
+    }
   }
 }
