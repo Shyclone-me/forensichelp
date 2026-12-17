@@ -8,5 +8,16 @@
       "remotePort": "443",
       "pid": 502
     }
+  },
+  "csv": {
+    "input": "\"Proto\",\"LocalIP\",\"LocalPort\",\"RemoteIP\",\"RemotePort\",\"State\",\"Process\",\"PID\",\"AnalystColumn\"\r\n\"TCP\",\"10.0.2.4\",\"337\",\"192.0.2.3\",\"443\",\"ESTABLISHED\",\"test\",\"502\",\"Review \"\"PID\"\", linux_netstat\"\r\n",
+    "expect": {
+      "local": "10.0.2.4",
+      "localPort": "337",
+      "remote": "192.0.2.3",
+      "remotePort": "443",
+      "pid": 502,
+      "fields.AnalystColumn": "Review \"PID\", linux_netstat"
+    }
   }
 }
