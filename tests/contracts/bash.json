@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tCommandTime\tCommand\n205\tbash\t2023-09-12 14:02:33 UTC\tindexer --version",
+    "expect": {
+      "pid": 205,
+      "command": "indexer --version"
+    }
+  }
+}
