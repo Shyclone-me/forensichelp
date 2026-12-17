@@ -4,5 +4,12 @@
     "expect": {
       "fields.Value": "0xf4"
     }
+  },
+  "csv": {
+    "input": "\"Variable\",\"Value\",\"AnalystColumn\"\r\n\"Kernel Base\",\"0xf4\",\"Review \"\"Value\"\", info\"\r\n",
+    "expect": {
+      "fields.Value": "0xf4",
+      "fields.AnalystColumn": "Review \"Value\", info"
+    }
   }
 }
