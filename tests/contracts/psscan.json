@@ -7,5 +7,15 @@
       "offset": "0x80101000",
       "offsetType": "P"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"PPID\",\"ImageFileName\",\"Offset(P)\",\"CreateTime\",\"ExitTime\",\"AnalystColumn\"\r\n\"4\",\"0\",\"System\",\"0x80101000\",\"2025-06-10 09:00:00 UTC\",\"N/A\",\"Review \"\"ExitTime\"\", psscan\"\r\n",
+    "expect": {
+      "pid": 4,
+      "name": "System",
+      "offset": "0x80101000",
+      "offsetType": "P",
+      "fields.AnalystColumn": "Review \"ExitTime\", psscan"
+    }
   }
 }
