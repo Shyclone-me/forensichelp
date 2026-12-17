@@ -17,5 +17,25 @@
       "qdisc": "mq",
       "fields.AnalystColumn": "Review \"Flags\", linux.ip.Link"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "NS": 1,
+        "Interface": "eth0",
+        "MAC": "00:11:22:33:44:55",
+        "State": "UP",
+        "MTU": 1500,
+        "Qdisc": "mq",
+        "Qlen": 1000,
+        "Flags": "UP"
+      }
+    ],
+    "expect": {
+      "iface": "eth0",
+      "namespace": "1",
+      "mtu": "1500",
+      "qdisc": "mq"
+    }
   }
 }
