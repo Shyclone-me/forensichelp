@@ -5,5 +5,13 @@
       "pid": 992,
       "command": "worker.exe --job archive"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Args\",\"AnalystColumn\"\r\n\"992\",\"worker.exe\",\"worker.exe --job archive\",\"Review \"\"Args\"\", cmdline\"\r\n",
+    "expect": {
+      "pid": 992,
+      "command": "worker.exe --job archive",
+      "fields.AnalystColumn": "Review \"Args\", cmdline"
+    }
   }
 }
