@@ -13,5 +13,18 @@
       "command": "TEST=1",
       "fields.AnalystColumn": "Review \"Environment\", psenv"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Name": "lab",
+        "Pid": 8292,
+        "Environment": "TEST=1"
+      }
+    ],
+    "expect": {
+      "pid": 8292,
+      "command": "TEST=1"
+    }
   }
 }
