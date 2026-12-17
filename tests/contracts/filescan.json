@@ -13,5 +13,17 @@
       "offset": "0xa34",
       "fields.AnalystColumn": "Review \"Name\", filescan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc41",
+        "Name": "C:\\file.txt"
+      }
+    ],
+    "expect": {
+      "path": "C:\\file.txt",
+      "offset": "0xfffffffffffffc41"
+    }
   }
 }
