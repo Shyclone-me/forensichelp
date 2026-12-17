@@ -19,5 +19,22 @@
       "offsetType": "V",
       "fields.AnalystColumn": "Review \"Pid\", connections"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset(V)": "0xfffffffffffffc1f",
+        "Local Address": "10.0.0.2:200",
+        "Remote Address": "192.0.2.5:443",
+        "Pid": 8228
+      }
+    ],
+    "expect": {
+      "local": "10.0.0.2",
+      "localPort": "200",
+      "remote": "192.0.2.5",
+      "remotePort": "443",
+      "offsetType": "V"
+    }
   }
 }
