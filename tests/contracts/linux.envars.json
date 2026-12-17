@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tPPID\tCOMM\tKEY\tVALUE\n89\t7\tshell\tLANG\tC",
+    "expect": {
+      "pid": 89,
+      "command": "LANG=C"
+    }
+  }
+}
