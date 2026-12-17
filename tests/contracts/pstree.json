@@ -17,5 +17,21 @@
       "offsetType": "V",
       "fields.AnalystColumn": "Review \"Offset(V)\", pstree"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8200,
+        "PPID": "0",
+        "ImageFileName": "System",
+        "Offset(V)": "0xfffffffffffffc18"
+      }
+    ],
+    "expect": {
+      "pid": 8200,
+      "name": "System",
+      "offset": "0xfffffffffffffc18",
+      "offsetType": "V"
+    }
   }
 }
