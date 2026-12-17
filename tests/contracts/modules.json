@@ -15,5 +15,22 @@
       "module": "base.sys",
       "fields.AnalystColumn": "Review \"File output\", modules"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc37",
+        "Base": "0xfffffffffffffc37",
+        "Size": 256,
+        "Name": "base.sys",
+        "Path": "C:\\Windows\\base.sys",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc37",
+      "size": "256",
+      "module": "base.sys"
+    }
   }
 }
