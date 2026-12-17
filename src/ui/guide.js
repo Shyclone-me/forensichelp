@@ -21,4 +21,5 @@ const guide = {
   check_idt: 'Interrupt handler mappings.',
   'psxview': "Each column describes a particular enumeration method. Check which checks were available and whether the process had exited. A false value alone cannot establish concealment.",
   'pidhashtable': "Compare Linux task identifiers against the process list in the same capture. Check for nonleader TIDs and namespace differences before counting unmatched tasks.",
+  'netscan': "Use protocol, endpoint pair, state, owner and creation time together. A scanned endpoint may outlive its process. Check PID reuse before attributing a connection.",
 }
