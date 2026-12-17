@@ -13,5 +13,19 @@
       "module": "kernel",
       "fields.AnalystColumn": "Review \"Symbol\", check_idt"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Index": 8,
+        "Address": "0xfffffffffffffc3f",
+        "Module": "kernel",
+        "Symbol": "handler"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc3f",
+      "module": "kernel"
+    }
   }
 }
