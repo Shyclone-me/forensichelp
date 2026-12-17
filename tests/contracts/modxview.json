@@ -5,5 +5,13 @@
       "start": "0x9000",
       "module": "test"
     }
+  },
+  "csv": {
+    "input": "\"Name\",\"Address\",\"In procfs\",\"In sysfs\",\"In scan\",\"Taints\",\"AnalystColumn\"\r\n\"test\",\"0x9000\",\"False\",\"True\",\"True\",\"-\",\"Review \"\"Taints\"\", modxview\"\r\n",
+    "expect": {
+      "start": "0x9000",
+      "module": "test",
+      "fields.AnalystColumn": "Review \"Taints\", modxview"
+    }
   }
 }
