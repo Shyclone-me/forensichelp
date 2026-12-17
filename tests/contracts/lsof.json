@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tTID\tProcess\tFD\tPath\tDevice\tInode\tType\tMode\tChanged\tModified\tAccessed\tSize\n318\t318\tindexer\t3\t/home/lab/docs.txt\t8:1\t44\tREG\t0644\t2023-09-12 14:01:00 UTC\t2023-09-12 14:01:00 UTC\t2023-09-12 14:03:01 UTC\t280",
+    "expect": {
+      "path": "/home/lab/docs.txt",
+      "pid": 318
+    }
+  }
+}
