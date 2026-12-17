@@ -1,0 +1,6 @@
+Volatility 3 Framework 2.26.0
+
+PID	PPID	ImageFileName	Offset(V)	Threads	Handles	SessionId	Wow64	CreateTime	ExitTime	File output
+4	0	System	0xffff9d03e0230000	105	528	0	False	2024-05-02 16:31:20.000000 UTC	N/A	Disabled
+288	4	smss.exe	0xffff9d03e0231200	2	54	0	False	2024-05-02 16:31:21.000000 UTC	N/A	Disabled
+432	288	wininit.exe	0xffff9d03e0232400	3	75	0	False	2024-05-02 16:31:22.000000 UTC	N/A	Disabled
