@@ -28,5 +28,13 @@
       "pid": 8276,
       "command": "TEMP=C:\\Temp"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tBlock\tVariable\tValue\r\n[truncated-PID]\r\n610\tdesktop.exe\t0x51\tTEMP\tC:\\Temp",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 610,
+      "command": "TEMP=C:\\Temp"
+    }
   }
 }
