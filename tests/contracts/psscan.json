@@ -17,5 +17,23 @@
       "offsetType": "P",
       "fields.AnalystColumn": "Review \"ExitTime\", psscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8208,
+        "PPID": "0",
+        "ImageFileName": "System",
+        "Offset(P)": "0xfffffffffffffc1a",
+        "CreateTime": "2025-06-10 09:00:00 UTC",
+        "ExitTime": "N/A"
+      }
+    ],
+    "expect": {
+      "pid": 8208,
+      "name": "System",
+      "offset": "0xfffffffffffffc1a",
+      "offsetType": "P"
+    }
   }
 }
