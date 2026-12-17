@@ -28,4 +28,5 @@ const guide = {
   'sockets': "Local bindings can describe a service without a connected peer. Check the protocol number, address and owning PID before comparing with connection records.",
   'sockscan': "A recovered socket structure can persist after close. Compare local port, protocol and creation time against sockets and inspect any available owner.",
   'linux_netstat': "Legacy Linux text can combine an executable name and PID in one column. Confirm that ownership and port boundaries survived copying, especially for IPv6.",
+  'sockstat': "Check the owning task, descriptor, family and network namespace together. Several descriptors can refer to one socket. Retain TID when distinguishing threads.",
 }
