@@ -5,5 +5,13 @@
       "pid": 89,
       "command": "LANG=C"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"PPID\",\"COMM\",\"KEY\",\"VALUE\",\"AnalystColumn\"\r\n\"89\",\"7\",\"shell\",\"LANG\",\"C\",\"Review \"\"VALUE\"\", linux.envars\"\r\n",
+    "expect": {
+      "pid": 89,
+      "command": "LANG=C",
+      "fields.AnalystColumn": "Review \"VALUE\", linux.envars"
+    }
   }
 }
