@@ -13,5 +13,21 @@
       "command": "SeDebugPrivilege",
       "fields.AnalystColumn": "Review \"Description\", privileges"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8280,
+        "Process": "lab.exe",
+        "Value": "5",
+        "Privilege": "SeDebugPrivilege",
+        "Attributes": "Enabled",
+        "Description": "Debug"
+      }
+    ],
+    "expect": {
+      "pid": 8280,
+      "command": "SeDebugPrivilege"
+    }
   }
 }
