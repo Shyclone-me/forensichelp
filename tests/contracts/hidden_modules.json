@@ -25,5 +25,13 @@
       "start": "0xfffffffffffffc3c",
       "module": "testmod"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset (V)\tName\r\n[truncated-Offset_(V)]\r\n0xffff2041\ttestmod",
+    "damage": "[truncated-Offset_(V)]",
+    "expect": {
+      "start": "0xffff2041",
+      "module": "testmod"
+    }
   }
 }
