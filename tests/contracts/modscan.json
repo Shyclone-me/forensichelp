@@ -15,5 +15,22 @@
       "module": "netlab.sys",
       "fields.AnalystColumn": "Review \"File output\", modscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc38",
+        "Base": "0xfffffffffffffc38",
+        "Size": 128,
+        "Name": "netlab.sys",
+        "Path": "C:\\Temp\\netlab.sys",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc38",
+      "size": "128",
+      "module": "netlab.sys"
+    }
   }
 }
