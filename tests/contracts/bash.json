@@ -5,5 +5,13 @@
       "pid": 205,
       "command": "indexer --version"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"CommandTime\",\"Command\",\"AnalystColumn\"\r\n\"205\",\"bash\",\"2023-09-12 14:02:33 UTC\",\"indexer --version\",\"Review \"\"Command\"\", bash\"\r\n",
+    "expect": {
+      "pid": 205,
+      "command": "indexer --version",
+      "fields.AnalystColumn": "Review \"Command\", bash"
+    }
   }
 }
