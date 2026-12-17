@@ -13,5 +13,19 @@
       "module": "testmod",
       "fields.AnalystColumn": "Review \"Module Name\", check_modules"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Module Address": "0xfffffffffffffc3d",
+        "Core Address": "0xff32",
+        "Init Address": "0x0",
+        "Module Name": "testmod"
+      }
+    ],
+    "expect": {
+      "start": "0xfffffffffffffc3d",
+      "module": "testmod"
+    }
   }
 }
