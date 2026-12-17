@@ -7,5 +7,15 @@
       "offset": "0xffff940800101000",
       "offsetType": "V"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"PPID\",\"ImageFileName\",\"Offset(V)\",\"AnalystColumn\"\r\n\"4\",\"0\",\"System\",\"0xffff940800101000\",\"Review \"\"Offset(V)\"\", pstree\"\r\n",
+    "expect": {
+      "pid": 4,
+      "name": "System",
+      "offset": "0xffff940800101000",
+      "offsetType": "V",
+      "fields.AnalystColumn": "Review \"Offset(V)\", pstree"
+    }
   }
 }
