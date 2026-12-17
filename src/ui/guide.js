@@ -27,4 +27,5 @@ const guide = {
   'connscan': "Pool remnants can describe closed connections. Compare both endpoints and owner with connections. Keep the scan offset in its declared address space.",
   'sockets': "Local bindings can describe a service without a connected peer. Check the protocol number, address and owning PID before comparing with connection records.",
   'sockscan': "A recovered socket structure can persist after close. Compare local port, protocol and creation time against sockets and inspect any available owner.",
+  'linux_netstat': "Legacy Linux text can combine an executable name and PID in one column. Confirm that ownership and port boundaries survived copying, especially for IPv6.",
 }
