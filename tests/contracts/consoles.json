@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tConsoleInfo\tProperty\tAddress\tData\n781\tcli.exe\t0x40\tTitle\t0xf4\tTerminal",
+    "expect": {
+      "pid": 781,
+      "command": "Terminal"
+    }
+  }
+}
