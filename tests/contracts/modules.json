@@ -32,5 +32,14 @@
       "size": "256",
       "module": "base.sys"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset\tBase\tSize\tName\tPath\tFile output\r\n[truncated-Offset]\r\n0xfa00\t0xf100\t256\tbase.sys\tC:\\Windows\\base.sys\tDisabled",
+    "damage": "[truncated-Offset]",
+    "expect": {
+      "start": "0xf100",
+      "size": "256",
+      "module": "base.sys"
+    }
   }
 }
