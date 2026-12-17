@@ -36,4 +36,5 @@ const guide = {
   'psaux': "Compare the executable argument with COMM and the parent process. Scripts, wrappers and shortened task names can differ from the executable path.",
   'bash': "Use command times only when recovered. Shared history and multiple terminals can obscure attribution. Check shell process ancestry before linking commands to an account.",
   'psenv': "Legacy environment strings can mix names and values. Review delimiters in the original row and compare related tasks for inherited settings.",
+  'linux.envars': "Review key and value pairs by process and parent. Shared values may simply be inherited. Exclude credentials from reports and exports.",
 }
