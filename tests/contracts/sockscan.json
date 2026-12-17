@@ -17,5 +17,24 @@
       "pid": 55,
       "fields.AnalystColumn": "Review \"Create Time\", sockscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset(P)": "0xfffffffffffffc22",
+        "PID": 8240,
+        "Port": 80,
+        "Proto": 6,
+        "Protocol": "TCP",
+        "Address": "0xfffffffffffffc22",
+        "Create Time": "2020-02-03 14:03:00 UTC"
+      }
+    ],
+    "expect": {
+      "local": "0xfffffffffffffc22",
+      "localPort": "80",
+      "protocol": "TCP",
+      "pid": 8240
+    }
   }
 }
