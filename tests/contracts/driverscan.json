@@ -15,5 +15,22 @@
       "module": "sample",
       "fields.AnalystColumn": "Review \"Name\", driverscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc39",
+        "Start": "0x40",
+        "Size": 64,
+        "Service Key": "svc",
+        "Driver Name": "sample",
+        "Name": "sample"
+      }
+    ],
+    "expect": {
+      "start": "0x40",
+      "size": "64",
+      "module": "sample"
+    }
   }
 }
