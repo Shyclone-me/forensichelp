@@ -15,5 +15,27 @@
       "path": "/usr/bin/indexer",
       "fields.AnalystColumn": "Review \"File output\", proc.Maps"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8320,
+        "Process": "indexer",
+        "Start": "0x7f502000",
+        "End": "0x7f503000",
+        "Flags": "r-x",
+        "PgOff": "0",
+        "Major": 8,
+        "Minor": 1,
+        "Inode": 15,
+        "File Path": "/usr/bin/indexer",
+        "File output": "Disabled"
+      }
+    ],
+    "expect": {
+      "start": "0x7f502000",
+      "end": "0x7f503000",
+      "path": "/usr/bin/indexer"
+    }
   }
 }
