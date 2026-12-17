@@ -5,5 +5,13 @@
       "pid": 610,
       "command": "TEMP=C:\\Temp"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Block\",\"Variable\",\"Value\",\"AnalystColumn\"\r\n\"610\",\"desktop.exe\",\"0x51\",\"TEMP\",\"C:\\Temp\",\"Review \"\"Value\"\", envars\"\r\n",
+    "expect": {
+      "pid": 610,
+      "command": "TEMP=C:\\Temp",
+      "fields.AnalystColumn": "Review \"Value\", envars"
+    }
   }
 }
