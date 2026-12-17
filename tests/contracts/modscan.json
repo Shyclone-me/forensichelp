@@ -32,5 +32,14 @@
       "size": "128",
       "module": "netlab.sys"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset\tBase\tSize\tName\tPath\tFile output\r\n[truncated-Offset]\r\n0xfa20\t0xf400\t128\tnetlab.sys\tC:\\Temp\\netlab.sys\tDisabled",
+    "damage": "[truncated-Offset]",
+    "expect": {
+      "start": "0xf400",
+      "size": "128",
+      "module": "netlab.sys"
+    }
   }
 }
