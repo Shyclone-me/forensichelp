@@ -1,0 +1,12 @@
+{
+  "tsv": {
+    "input": "Offset(V)\tLocal Address\tRemote Address\tPid\n0xa0\t10.0.0.2:200\t192.0.2.5:443\t80",
+    "expect": {
+      "local": "10.0.0.2",
+      "localPort": "200",
+      "remote": "192.0.2.5",
+      "remotePort": "443",
+      "offsetType": "V"
+    }
+  }
+}
