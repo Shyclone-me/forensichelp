@@ -37,5 +37,14 @@
       "end": "0x4000",
       "path": "/bin/sys"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset\tPid\tName\tStart\tEnd\tFlags\tPgoff\tMajor\tMinor\tInode\tFile Path\r\n[truncated-Offset]\r\n0x71\t46\tsys\t0x3000\t0x4000\tr-x\t0\t8\t1\t46\t/bin/sys",
+    "damage": "[truncated-Offset]",
+    "expect": {
+      "start": "0x3000",
+      "end": "0x4000",
+      "path": "/bin/sys"
+    }
   }
 }
