@@ -32,5 +32,14 @@
       "end": "0x400",
       "path": "/bin/shell"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tStart\tEnd\tFile Path\tFile Output\r\n[truncated-PID]\r\n41\tshell\t0x200\t0x400\t/bin/shell\tDisabled",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "start": "0x200",
+      "end": "0x400",
+      "path": "/bin/shell"
+    }
   }
 }
