@@ -4,5 +4,12 @@
     "expect": {
       "fields.Boot Time": "2023-09-12 13:59:58 UTC"
     }
+  },
+  "csv": {
+    "input": "\"TIME NS\",\"Boot Time\",\"AnalystColumn\"\r\n\"0\",\"2023-09-12 13:59:58 UTC\",\"Review \"\"Boot Time\"\", boottime\"\r\n",
+    "expect": {
+      "fields.Boot Time": "2023-09-12 13:59:58 UTC",
+      "fields.AnalystColumn": "Review \"Boot Time\", boottime"
+    }
   }
 }
