@@ -34,5 +34,15 @@
       "tid": 8216,
       "ppid": 1
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOFFSET\tPID\tTID\tPPID\tCOMM\r\n[truncated-OFFSET]\r\n0xffff0192\t72\t72\t1\tlogger",
+    "damage": "[truncated-OFFSET]",
+    "expect": {
+      "pid": 72,
+      "name": "logger",
+      "tid": 72,
+      "ppid": 1
+    }
   }
 }
