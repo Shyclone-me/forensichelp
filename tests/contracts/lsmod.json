@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "Address\tName\tSize\n0xffff880000000abc\ttestmod\t16384",
+    "expect": {
+      "start": "0xffff880000000abc",
+      "size": "16384",
+      "module": "testmod"
+    }
+  }
+}
