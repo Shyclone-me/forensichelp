@@ -5,5 +5,13 @@
       "path": "/var/test",
       "fields.InodeNum": "334"
     }
+  },
+  "csv": {
+    "input": "\"SuperblockAddr\",\"MountPoint\",\"Device\",\"InodeNum\",\"InodeAddr\",\"FileType\",\"InodePages\",\"CachedPages\",\"FileMode\",\"AccessTime\",\"ModificationTime\",\"ChangeTime\",\"FilePath\",\"InodeSize\",\"AnalystColumn\"\r\n\"0xffff1\",\"/\",\"8:1\",\"334\",\"0x41\",\"REG\",\"1\",\"1\",\"0644\",\"-\",\"-\",\"-\",\"/var/test\",\"42\",\"Review \"\"InodeSize\"\", pagecache.Files\"\r\n",
+    "expect": {
+      "path": "/var/test",
+      "fields.InodeNum": "334",
+      "fields.AnalystColumn": "Review \"InodeSize\", pagecache.Files"
+    }
   }
 }
