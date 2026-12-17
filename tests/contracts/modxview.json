@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Name\tAddress\tIn procfs\tIn sysfs\tIn scan\tTaints\ntest\t0x9000\tFalse\tTrue\tTrue\t-",
+    "expect": {
+      "start": "0x9000",
+      "module": "test"
+    }
+  }
+}
