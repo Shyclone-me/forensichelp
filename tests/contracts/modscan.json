@@ -1,0 +1,10 @@
+{
+  "tsv": {
+    "input": "Offset\tBase\tSize\tName\tPath\tFile output\n0xfa20\t0xf400\t128\tnetlab.sys\tC:\\Temp\\netlab.sys\tDisabled",
+    "expect": {
+      "start": "0xf400",
+      "size": "128",
+      "module": "netlab.sys"
+    }
+  }
+}
