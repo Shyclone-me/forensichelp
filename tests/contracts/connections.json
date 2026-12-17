@@ -36,5 +36,16 @@
       "remotePort": "443",
       "offsetType": "V"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset(V)\tLocal Address\tRemote Address\tPid\r\n[truncated-Offset(V)]\r\n0xa0\t10.0.0.2:200\t192.0.2.5:443\t80",
+    "damage": "[truncated-Offset(V)]",
+    "expect": {
+      "local": "10.0.0.2",
+      "localPort": "200",
+      "remote": "192.0.2.5",
+      "remotePort": "443",
+      "offsetType": "V"
+    }
   }
 }
