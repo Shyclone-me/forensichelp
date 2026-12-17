@@ -29,5 +29,13 @@
       "pid": 8268,
       "command": "dir"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tConsoleInfo\tProperty\tAddress\tData\r\n[truncated-PID]\r\n777\tcmd.exe\t0xf0\tHistory\t0xf4\tdir",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 777,
+      "command": "dir"
+    }
   }
 }
