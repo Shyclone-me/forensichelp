@@ -1,0 +1,10 @@
+Volatility Foundation Volatility Framework 2.6.1
+Name                 Pid             Uid
+systemd              1
+.systemd-journal     371
+.sshd                495
+..sshd               592             1000
+...bash              618             1000
+....python3          656             1000
+[kthreadd]           2
+.[kworker/0:0]       3
