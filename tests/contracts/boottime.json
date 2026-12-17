@@ -1,0 +1,8 @@
+{
+  "tsv": {
+    "input": "TIME NS\tBoot Time\n0\t2023-09-12 13:59:58 UTC",
+    "expect": {
+      "fields.Boot Time": "2023-09-12 13:59:58 UTC"
+    }
+  }
+}
