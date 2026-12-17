@@ -19,5 +19,28 @@
       "pid": 992,
       "fields.AnalystColumn": "Review \"Created\", netscan"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "Offset": "0xfffffffffffffc1d",
+        "Proto": "TCPv4",
+        "LocalAddr": "192.0.2.9",
+        "LocalPort": 54321,
+        "ForeignAddr": "198.51.100.22",
+        "ForeignPort": 4444,
+        "State": "ESTABLISHED",
+        "PID": 8220,
+        "Owner": "worker.exe",
+        "Created": "2025-06-10 09:01:12 UTC"
+      }
+    ],
+    "expect": {
+      "local": "192.0.2.9",
+      "localPort": "54321",
+      "remote": "198.51.100.22",
+      "remotePort": "4444",
+      "pid": 8220
+    }
   }
 }
