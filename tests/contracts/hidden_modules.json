@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "Offset (V)\tName\n0xffff2041\ttestmod",
+    "expect": {
+      "start": "0xffff2041",
+      "module": "testmod"
+    }
+  }
+}
