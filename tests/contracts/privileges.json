@@ -5,5 +5,13 @@
       "pid": 456,
       "command": "SeDebugPrivilege"
     }
+  },
+  "csv": {
+    "input": "\"PID\",\"Process\",\"Value\",\"Privilege\",\"Attributes\",\"Description\",\"AnalystColumn\"\r\n\"456\",\"lab.exe\",\"5\",\"SeDebugPrivilege\",\"Enabled\",\"Debug\",\"Review \"\"Description\"\", privileges\"\r\n",
+    "expect": {
+      "pid": 456,
+      "command": "SeDebugPrivilege",
+      "fields.AnalystColumn": "Review \"Description\", privileges"
+    }
   }
 }
