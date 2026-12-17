@@ -35,5 +35,14 @@
       "end": "0x5000",
       "perms": "rwx"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tStart\tEnd\tPath\tProtection\tHexdump\tDisasm\tFile output\r\n[truncated-PID]\r\n872\tjit\t0x4000\t0x5000\t-\trwx\t00\t-\tDisabled",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "start": "0x4000",
+      "end": "0x5000",
+      "perms": "rwx"
+    }
   }
 }
