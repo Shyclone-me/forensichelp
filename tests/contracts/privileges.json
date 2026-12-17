@@ -29,5 +29,13 @@
       "pid": 8280,
       "command": "SeDebugPrivilege"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tProcess\tValue\tPrivilege\tAttributes\tDescription\r\n[truncated-PID]\r\n456\tlab.exe\t5\tSeDebugPrivilege\tEnabled\tDebug",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 456,
+      "command": "SeDebugPrivilege"
+    }
   }
 }
