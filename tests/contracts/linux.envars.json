@@ -28,5 +28,13 @@
       "pid": 8296,
       "command": "LANG=C"
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nPID\tPPID\tCOMM\tKEY\tVALUE\r\n[truncated-PID]\r\n89\t7\tshell\tLANG\tC",
+    "damage": "[truncated-PID]",
+    "expect": {
+      "pid": 89,
+      "command": "LANG=C"
+    }
   }
 }
