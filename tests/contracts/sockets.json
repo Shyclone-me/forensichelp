@@ -36,5 +36,15 @@
       "protocol": "TCP",
       "pid": 8236
     }
+  },
+  "terminal": {
+    "input": "\u001b[32mVolatility 3 Framework\u001b[0m\r\nProgress: 100%\r\nOffset(V)\tPID\tPort\tProto\tProtocol\tAddress\tCreate Time\r\n[truncated-Offset(V)]\r\n0xff\t55\t80\t6\tTCP\t0.0.0.0\t2020-02-03 14:03:00 UTC",
+    "damage": "[truncated-Offset(V)]",
+    "expect": {
+      "local": "0.0.0.0",
+      "localPort": "80",
+      "protocol": "TCP",
+      "pid": 55
+    }
   }
 }
