@@ -13,5 +13,29 @@
       "fields.InodeNum": "334",
       "fields.AnalystColumn": "Review \"InodeSize\", pagecache.Files"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "SuperblockAddr": "0xffff1",
+        "MountPoint": "/",
+        "Device": "8:1",
+        "InodeNum": 334,
+        "InodeAddr": "0x41",
+        "FileType": "REG",
+        "InodePages": 1,
+        "CachedPages": 1,
+        "FileMode": "0644",
+        "AccessTime": "-",
+        "ModificationTime": "-",
+        "ChangeTime": "-",
+        "FilePath": "/var/test",
+        "InodeSize": 42
+      }
+    ],
+    "expect": {
+      "path": "/var/test",
+      "fields.InodeNum": 334
+    }
   }
 }
