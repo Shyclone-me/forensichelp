@@ -13,5 +13,21 @@
       "command": "Terminal",
       "fields.AnalystColumn": "Review \"Data\", consoles"
     }
+  },
+  "json": {
+    "input": [
+      {
+        "PID": 8272,
+        "Process": "cli.exe",
+        "ConsoleInfo": "0x40",
+        "Property": "Title",
+        "Address": "0xfffffffffffffc2a",
+        "Data": "Terminal"
+      }
+    ],
+    "expect": {
+      "pid": 8272,
+      "command": "Terminal"
+    }
   }
 }
