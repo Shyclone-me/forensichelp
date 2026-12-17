@@ -1,0 +1,9 @@
+{
+  "tsv": {
+    "input": "PID\tProcess\tArgs\n992\tworker.exe\tworker.exe --job archive",
+    "expect": {
+      "pid": 992,
+      "command": "worker.exe --job archive"
+    }
+  }
+}
