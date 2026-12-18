@@ -41,4 +41,5 @@ const guide = {
   'dlllist': "Compare image path, load address and size with mapped memory for the same process. Missing pages or loader state may leave gaps in the inventory.",
   'elfs': "Compare mapped ELF ranges and file paths with process maps. Missing path data may reflect an unavailable backing file or an incomplete capture.",
   'proc_maps': "For legacy Linux mappings, check device, inode, file offset and permissions together. Anonymous regions may be ordinary heap or runtime allocations.",
+  'proc.Maps': "Review mapping boundaries and permission flags. A deleted executable mapping may follow a software upgrade. Correlate with file descriptors and process start time.",
 }
