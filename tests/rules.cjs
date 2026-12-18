@@ -39,3 +39,5 @@ const region = (Flags,Path='/opt/agent') => source('proc.Maps',[
   {PID:141,Process:'agent',Start:'0x1000',End:'0x2000',Flags,Path}
 ],'Linux')
 check('r3',[region('rwx')],[region('r-x')])
+const conflict = source('psscan',[{...processRow,ImageFileName:'alternate.exe'}])
+check('r4',[list,conflict],[list,scan])
