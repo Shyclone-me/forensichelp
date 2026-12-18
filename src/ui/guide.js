@@ -51,4 +51,5 @@ const guide = {
   'check_modules': "Compare reported module addresses and names with the loaded module list. Verify kernel symbol compatibility before interpreting discrepancies.",
   'modxview': "Check the observation flags for each independent module view. Missing or unavailable checks require separate treatment from explicit negative results.",
   'filescan': "File objects can outlive open handles. Compare paths with handle references and mappings before attributing file use to a process.",
+  'pagecache.Files': "Use device, mount point and inode with the path. Cached page counts indicate availability in memory. A cached entry alone cannot identify the process that accessed it.",
 }
