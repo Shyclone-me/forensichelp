@@ -33,3 +33,5 @@ const extra = {...processRow,PID:108}
 check('r0',[list,source('psscan',[extra])],[list,scan])
 const image = (Path) => source('pslist',[{...processRow,Path}])
 check('r1',[image('')],[image('C:\\Apps\\viewer.exe')])
+const file = (Name) => source('filescan',[{Offset:'0x1200',Name}])
+check('r2',[file('C:\\Temp\\updater.exe')],[file('C:\\Temp\\updater.txt')])
