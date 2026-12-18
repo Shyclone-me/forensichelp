@@ -56,3 +56,7 @@ const family = (ImageFileName) => source('pslist',[
   {...processRow,ImageFileName},{PID:108,PPID:104,ImageFileName:'powershell.exe'}
 ])
 check('r8',[family('winword.exe')],[family('terminal.exe')])
+const access = (Attributes) => source('privileges',[
+  {PID:104,Process:'viewer.exe',Privilege:'SeDebugPrivilege',Attributes}
+])
+check('r9',[access('Enabled')],[access('Disabled')])
