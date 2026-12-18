@@ -64,3 +64,5 @@ const named = (ImageFileName) => source('pslist',[{...processRow,ImageFileName}]
 check('r10',[named('svch0st.exe')],[named('svchost.exe')])
 const command = (Args) => source('cmdline',[{PID:104,Process:'viewer.exe',Args}])
 check('r11',[command('tool -EncodedCommand')],[command('tool --help')])
+const mapping = {PID:104,Process:'viewer.exe',Start:'0x200',End:'0x400',Protection:'r-x'}
+check('r12',[source('malfind',[mapping])],[source('vadinfo',[mapping])])
