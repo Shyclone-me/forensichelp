@@ -49,4 +49,5 @@ const guide = {
   'lsmod': "Record Linux module names, sizes and addresses. Compare with independent module checks using the same kernel symbols. Built-in kernel code may lack a loadable module entry.",
   'hidden_modules': "Investigate candidates alongside lsmod, check_modules and symbol context. Unload timing and stale allocation data can explain a missing list entry.",
   'check_modules': "Compare reported module addresses and names with the loaded module list. Verify kernel symbol compatibility before interpreting discrepancies.",
+  'modxview': "Check the observation flags for each independent module view. Missing or unavailable checks require separate treatment from explicit negative results.",
 }
