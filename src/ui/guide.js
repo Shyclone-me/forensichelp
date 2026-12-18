@@ -53,4 +53,5 @@ const guide = {
   'filescan': "File objects can outlive open handles. Compare paths with handle references and mappings before attributing file use to a process.",
   'pagecache.Files': "Use device, mount point and inode with the path. Cached page counts indicate availability in memory. A cached entry alone cannot identify the process that accessed it.",
   'boottime': "Keep the original boot timestamp and time namespace. Check the zone before comparing process starts and investigate clock or namespace offsets.",
+  'info': "Use the reported system metadata to document the capture context. Check build and symbol information before interpreting addresses or comparing timestamps.",
 }
