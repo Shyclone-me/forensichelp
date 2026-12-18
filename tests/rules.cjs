@@ -74,3 +74,5 @@ const listener = (LocalAddr) => source('netscan',[
 ])
 check('r16',[listener('0.0.0.0')],[listener('127.0.0.1')])
 check('r17',[region('r-x','/opt/lib.so (deleted)')],[region('rw-','/opt/lib.so (deleted)')])
+const twoListed = source('pslist',[processRow,extra])
+check('r18',[twoListed,scan],[twoListed])
