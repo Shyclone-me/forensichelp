@@ -67,3 +67,4 @@ check('r11',[command('tool -EncodedCommand')],[command('tool --help')])
 const mapping = {PID:104,Process:'viewer.exe',Start:'0x200',End:'0x400',Protection:'r-x'}
 check('r12',[source('malfind',[mapping])],[source('vadinfo',[mapping])])
 check('r13',[image('C:\\Downloads\\viewer.exe')],[image('C:\\Apps\\viewer.exe')])
+check('r14',[region('r-x','/opt/.private/app')],[region('r-x','/opt/private/app')])
