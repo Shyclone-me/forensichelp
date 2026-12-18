@@ -48,4 +48,5 @@ const guide = {
   'ssdt': "Review service indices and target symbols against the expected OS build. Missing symbols or legitimate instrumentation can explain unfamiliar target names.",
   'lsmod': "Record Linux module names, sizes and addresses. Compare with independent module checks using the same kernel symbols. Built-in kernel code may lack a loadable module entry.",
   'hidden_modules': "Investigate candidates alongside lsmod, check_modules and symbol context. Unload timing and stale allocation data can explain a missing list entry.",
+  'check_modules': "Compare reported module addresses and names with the loaded module list. Verify kernel symbol compatibility before interpreting discrepancies.",
 }
