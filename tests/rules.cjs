@@ -45,3 +45,6 @@ const connection = (ForeignPort) => source('netscan',[
   {LocalAddr:'192.0.2.6',LocalPort:32123,ForeignAddr:'198.51.100.8',ForeignPort,Proto:'TCPv4'}
 ])
 check('r5',[connection(4444)],[connection(443)])
+const moduleView = (plugin,Name) => source(plugin,[{Name,Base:'0x3810',Size:'512'}])
+const listed = moduleView('modules','unit.sys')
+check('r6',[listed,moduleView('modscan','other.sys')],[listed,moduleView('modscan','unit.sys')])
