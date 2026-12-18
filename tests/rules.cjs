@@ -31,3 +31,5 @@ const list = source('pslist',[processRow])
 const scan = source('psscan',[processRow])
 const extra = {...processRow,PID:108}
 check('r0',[list,source('psscan',[extra])],[list,scan])
+const image = (Path) => source('pslist',[{...processRow,Path}])
+check('r1',[image('')],[image('C:\\Apps\\viewer.exe')])
