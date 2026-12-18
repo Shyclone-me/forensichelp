@@ -48,3 +48,7 @@ check('r5',[connection(4444)],[connection(443)])
 const moduleView = (plugin,Name) => source(plugin,[{Name,Base:'0x3810',Size:'512'}])
 const listed = moduleView('modules','unit.sys')
 check('r6',[listed,moduleView('modscan','other.sys')],[listed,moduleView('modscan','unit.sys')])
+const lifetime = (ExitTime) => source('psscan',[
+  {...processRow,CreateTime:'2025-03-01 01:00:00 UTC',ExitTime}
+])
+check('r7',[lifetime('2025-03-01 00:59:00 UTC')],[lifetime('2025-03-01 01:01:00 UTC')])
