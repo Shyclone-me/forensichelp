@@ -62,3 +62,5 @@ const access = (Attributes) => source('privileges',[
 check('r9',[access('Enabled')],[access('Disabled')])
 const named = (ImageFileName) => source('pslist',[{...processRow,ImageFileName}])
 check('r10',[named('svch0st.exe')],[named('svchost.exe')])
+const command = (Args) => source('cmdline',[{PID:104,Process:'viewer.exe',Args}])
+check('r11',[command('tool -EncodedCommand')],[command('tool --help')])
