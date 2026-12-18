@@ -43,4 +43,5 @@ const guide = {
   'proc_maps': "For legacy Linux mappings, check device, inode, file offset and permissions together. Anonymous regions may be ordinary heap or runtime allocations.",
   'proc.Maps': "Review mapping boundaries and permission flags. A deleted executable mapping may follow a software upgrade. Correlate with file descriptors and process start time.",
   'modules': "Compare listed Windows kernel images with modscan by module name and available base address. Review paths and sizes before concluding two names refer to one image.",
+  'modscan': "Scanned module remnants may reflect unloaded drivers. Check for a matching list entry, address range and independent driver evidence.",
 }
