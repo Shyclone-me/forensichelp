@@ -38,4 +38,5 @@ const guide = {
   'psenv': "Legacy environment strings can mix names and values. Review delimiters in the original row and compare related tasks for inherited settings.",
   'linux.envars': "Review key and value pairs by process and parent. Shared values may simply be inherited. Exclude credentials from reports and exports.",
   'vadinfo': "Inspect address ranges, protection, backing file and private memory together. Check whether the renderer reports byte addresses or page numbers before interpreting region size.",
+  'dlllist': "Compare image path, load address and size with mapped memory for the same process. Missing pages or loader state may leave gaps in the inventory.",
 }
