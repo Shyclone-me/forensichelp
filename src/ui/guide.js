@@ -15,7 +15,7 @@ const guide = {
   'malfind': "Treat selected regions as review leads. Inspect permissions, backing files and surrounding mappings. Runtime compilation and instrumentation can create executable writable memory.",
   'envars': "Inspect environment variables in process context. Values may be inherited, outdated or sensitive. Redact secrets before sharing a report.",
   'privileges': "Distinguish privileges present in a token from privileges enabled at capture time. An enabled privilege alone does not demonstrate use. Check the account and service role.",
-  lsof: 'Open file descriptors.',
+  'lsof': "Review descriptor number, inode, device and process together. Multiple descriptors may reference one file. Deleted names can remain open.",
   'handles': "Filter by object type before interpreting names as paths. Compare the process, handle value and granted access. Granted rights alone do not show which operations occurred.",
   'check_syscall': "Check the syscall table name, index and handler address together. Validate the symbol and owning code range for the exact kernel before drawing conclusions.",
   'check_idt': "Review the interrupt vector and handler address against matching kernel symbols. Architecture and virtualization can affect expected handler locations.",
