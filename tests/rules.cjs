@@ -60,3 +60,5 @@ const access = (Attributes) => source('privileges',[
   {PID:104,Process:'viewer.exe',Privilege:'SeDebugPrivilege',Attributes}
 ])
 check('r9',[access('Enabled')],[access('Disabled')])
+const named = (ImageFileName) => source('pslist',[{...processRow,ImageFileName}])
+check('r10',[named('svch0st.exe')],[named('svchost.exe')])
