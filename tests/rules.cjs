@@ -69,3 +69,7 @@ check('r12',[source('malfind',[mapping])],[source('vadinfo',[mapping])])
 check('r13',[image('C:\\Downloads\\viewer.exe')],[image('C:\\Apps\\viewer.exe')])
 check('r14',[region('r-x','/opt/.private/app')],[region('r-x','/opt/private/app')])
 check('r15',[image('C:\\Apps\\other.exe')],[image('C:\\Apps\\VIEWER.EXE')])
+const listener = (LocalAddr) => source('netscan',[
+  {PID:104,LocalAddr,LocalPort:31337,Proto:'TCPv4',State:'LISTENING'}
+])
+check('r16',[listener('0.0.0.0')],[listener('127.0.0.1')])
