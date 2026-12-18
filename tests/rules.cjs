@@ -52,3 +52,7 @@ const lifetime = (ExitTime) => source('psscan',[
   {...processRow,CreateTime:'2025-03-01 01:00:00 UTC',ExitTime}
 ])
 check('r7',[lifetime('2025-03-01 00:59:00 UTC')],[lifetime('2025-03-01 01:01:00 UTC')])
+const family = (ImageFileName) => source('pslist',[
+  {...processRow,ImageFileName},{PID:108,PPID:104,ImageFileName:'powershell.exe'}
+])
+check('r8',[family('winword.exe')],[family('terminal.exe')])
