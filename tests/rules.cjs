@@ -1,0 +1,33 @@
+const assert = require('node:assert/strict')
+const {ingest, derive, presets} = require('./runtime.cjs')
+
+// Each comparison varies one condition and also verifies disabled-rule behavior.
+function source(plugin, rows, os='Windows') {
+  const result = ingest(JSON.stringify(rows), {plugin, os})
+  assert.equal(result.records.length, rows.length, plugin+' fixture lost rows')
+  return result
+}
+function check(id, hits, controls) {
+  const rule = presets.find(r => r.id === id)
+  assert.ok(rule, id)
+  const run = (sources, enabled) => derive(
+    sources.map((s,i)=>({...s,id:'source-'+i})), [{...rule,enabled}]
+  )
+  const observed = run(hits,true)
+  assert.ok(observed.findings.length,rule.name+' missed the positive example')
+  for(const finding of observed.findings) {
+    assert.equal(finding.id,id)
+    assert.ok(observed.all.some(row=>row.key===finding.source && row.plugin===finding.plugin))
+    assert.ok(finding.why && finding.benign && finding.next)
+    assert.match(finding.confidence,/^(low|medium|high)$/)
+    assert.match(finding.severity,/^(low|medium|high)$/)
+  }
+  assert.equal(run(controls,true).findings.length,0,rule.name+' matched the control')
+  assert.equal(run(hits,false).findings.length,0,rule.name+' fired while disabled')
+  console.log('PASS',id,rule.name)
+}
+const processRow = {PID:104,PPID:0,ImageFileName:'viewer.exe'}
+const list = source('pslist',[processRow])
+const scan = source('psscan',[processRow])
+const extra = {...processRow,PID:108}
+check('r0',[list,source('psscan',[extra])],[list,scan])
