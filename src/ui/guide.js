@@ -17,7 +17,7 @@ const guide = {
   'privileges': "Distinguish privileges present in a token from privileges enabled at capture time. An enabled privilege alone does not demonstrate use. Check the account and service role.",
   lsof: 'Open file descriptors.',
   handles: 'Open Windows object handles.',
-  check_syscall: 'System call handler mappings.',
+  'check_syscall': "Check the syscall table name, index and handler address together. Validate the symbol and owning code range for the exact kernel before drawing conclusions.",
   check_idt: 'Interrupt handler mappings.',
   'psxview': "Each column describes a particular enumeration method. Check which checks were available and whether the process had exited. A false value alone cannot establish concealment.",
   'pidhashtable': "Compare Linux task identifiers against the process list in the same capture. Check for nonleader TIDs and namespace differences before counting unmatched tasks.",
