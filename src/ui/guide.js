@@ -46,4 +46,5 @@ const guide = {
   'modscan': "Scanned module remnants may reflect unloaded drivers. Check for a matching list entry, address range and independent driver evidence.",
   'driverscan': "Compare driver object names and service keys with loaded modules. Object names can differ from filenames and several objects may share code.",
   'ssdt': "Review service indices and target symbols against the expected OS build. Missing symbols or legitimate instrumentation can explain unfamiliar target names.",
+  'lsmod': "Record Linux module names, sizes and addresses. Compare with independent module checks using the same kernel symbols. Built-in kernel code may lack a loadable module entry.",
 }
