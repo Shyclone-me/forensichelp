@@ -44,4 +44,5 @@ const guide = {
   'proc.Maps': "Review mapping boundaries and permission flags. A deleted executable mapping may follow a software upgrade. Correlate with file descriptors and process start time.",
   'modules': "Compare listed Windows kernel images with modscan by module name and available base address. Review paths and sizes before concluding two names refer to one image.",
   'modscan': "Scanned module remnants may reflect unloaded drivers. Check for a matching list entry, address range and independent driver evidence.",
+  'driverscan': "Compare driver object names and service keys with loaded modules. Object names can differ from filenames and several objects may share code.",
 }
