@@ -47,4 +47,5 @@ const guide = {
   'driverscan': "Compare driver object names and service keys with loaded modules. Object names can differ from filenames and several objects may share code.",
   'ssdt': "Review service indices and target symbols against the expected OS build. Missing symbols or legitimate instrumentation can explain unfamiliar target names.",
   'lsmod': "Record Linux module names, sizes and addresses. Compare with independent module checks using the same kernel symbols. Built-in kernel code may lack a loadable module entry.",
+  'hidden_modules': "Investigate candidates alongside lsmod, check_modules and symbol context. Unload timing and stale allocation data can explain a missing list entry.",
 }
