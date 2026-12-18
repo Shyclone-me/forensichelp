@@ -16,7 +16,7 @@ const guide = {
   'envars': "Inspect environment variables in process context. Values may be inherited, outdated or sensitive. Redact secrets before sharing a report.",
   'privileges': "Distinguish privileges present in a token from privileges enabled at capture time. An enabled privilege alone does not demonstrate use. Check the account and service role.",
   lsof: 'Open file descriptors.',
-  handles: 'Open Windows object handles.',
+  'handles': "Filter by object type before interpreting names as paths. Compare the process, handle value and granted access. Granted rights alone do not show which operations occurred.",
   'check_syscall': "Check the syscall table name, index and handler address together. Validate the symbol and owning code range for the exact kernel before drawing conclusions.",
   'check_idt': "Review the interrupt vector and handler address against matching kernel symbols. Architecture and virtualization can affect expected handler locations.",
   'psxview': "Each column describes a particular enumeration method. Check which checks were available and whether the process had exited. A false value alone cannot establish concealment.",
