@@ -12,7 +12,7 @@ const guide = {
   kernel: 'Module or handler inventory. Compare visibility before interpreting differences.',
   files: 'File objects or descriptors. A reference does not prove execution.',
   system: 'System metadata and clock context.',
-  malfind: 'Regions selected for further investigation.',
+  'malfind': "Treat selected regions as review leads. Inspect permissions, backing files and surrounding mappings. Runtime compilation and instrumentation can create executable writable memory.",
   'envars': "Inspect environment variables in process context. Values may be inherited, outdated or sensitive. Redact secrets before sharing a report.",
   'privileges': "Distinguish privileges present in a token from privileges enabled at capture time. An enabled privilege alone does not demonstrate use. Check the account and service role.",
   lsof: 'Open file descriptors.',
