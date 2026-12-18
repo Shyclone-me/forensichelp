@@ -18,7 +18,7 @@ const guide = {
   lsof: 'Open file descriptors.',
   handles: 'Open Windows object handles.',
   'check_syscall': "Check the syscall table name, index and handler address together. Validate the symbol and owning code range for the exact kernel before drawing conclusions.",
-  check_idt: 'Interrupt handler mappings.',
+  'check_idt': "Review the interrupt vector and handler address against matching kernel symbols. Architecture and virtualization can affect expected handler locations.",
   'psxview': "Each column describes a particular enumeration method. Check which checks were available and whether the process had exited. A false value alone cannot establish concealment.",
   'pidhashtable': "Compare Linux task identifiers against the process list in the same capture. Check for nonleader TIDs and namespace differences before counting unmatched tasks.",
   'netscan': "Use protocol, endpoint pair, state, owner and creation time together. A scanned endpoint may outlive its process. Check PID reuse before attributing a connection.",
