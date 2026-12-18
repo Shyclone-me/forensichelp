@@ -42,4 +42,5 @@ const guide = {
   'elfs': "Compare mapped ELF ranges and file paths with process maps. Missing path data may reflect an unavailable backing file or an incomplete capture.",
   'proc_maps': "For legacy Linux mappings, check device, inode, file offset and permissions together. Anonymous regions may be ordinary heap or runtime allocations.",
   'proc.Maps': "Review mapping boundaries and permission flags. A deleted executable mapping may follow a software upgrade. Correlate with file descriptors and process start time.",
+  'modules': "Compare listed Windows kernel images with modscan by module name and available base address. Review paths and sizes before concluding two names refer to one image.",
 }
