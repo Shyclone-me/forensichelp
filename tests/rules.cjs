@@ -35,3 +35,7 @@ const image = (Path) => source('pslist',[{...processRow,Path}])
 check('r1',[image('')],[image('C:\\Apps\\viewer.exe')])
 const file = (Name) => source('filescan',[{Offset:'0x1200',Name}])
 check('r2',[file('C:\\Temp\\updater.exe')],[file('C:\\Temp\\updater.txt')])
+const region = (Flags,Path='/opt/agent') => source('proc.Maps',[
+  {PID:141,Process:'agent',Start:'0x1000',End:'0x2000',Flags,Path}
+],'Linux')
+check('r3',[region('rwx')],[region('r-x')])
